@@ -1,0 +1,6 @@
+01-home|-theme midnight|8
+02-game|-theme midnight -fen r1bq1rk1/2p1bppp/p1np1n2/1p2p3/4P3/1BP2N1P/PP1P1PP1/RNBQR1K1_b_-_-_0_9|8
+03-review|-theme midnight -page review|40
+04-puzzles|-theme emerald -page puzzles|8
+05-themes|-theme atelier -page themes|8
+06-newgame|-theme midnight -page newgame|8

@@ -1,0 +1,10 @@
+.DS_Store
+xcuserdata/
+DerivedData/
+build/
+# 113 MB in total. Run Tools/fetch_networks.sh after cloning.
+Engine/Networks/*.nnue
+.build/
+
+# Local agent requests and reports
+.build/

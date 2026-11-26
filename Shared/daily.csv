@@ -1,0 +1,800 @@
+2026-11-01,IUoHI,2k5/R1P5/3r1b2/5pp1/4p3/4K3/5NPP/8 b - - 2 38,1340,crushing endgame fork short
+2026-11-02,BAtTh,3k4/pp1P4/4PK2/5p2/1B3P2/P7/4r3/4r3 w - - 4 41,1774,advancedPawn crushing endgame master masterVsMaster promotion short
+2026-11-03,4zRnW,r4r2/4qp2/p5p1/1p2p2k/2p1b2P/P7/1PPQ1P2/2KR2R1 w - - 0 25,1510,crushing discoveredAttack discoveredCheck long middlegame
+2026-11-04,3hRmZ,r1bq3r/pppp1kpp/8/2b1P3/4nP2/8/PPP3PP/RNBQ1R1K w - - 3 12,1539,advantage fork opening short
+2026-11-05,tDIUG,r1b5/pp4Q1/1kp2Q2/4p2p/2q5/5K1P/P4P2/6R1 b - - 5 26,1729,dovetailMate endgame mate mateIn2 short
+2026-11-06,dMq7O,2r1k3/2P3bp/3pppp1/1P1N4/8/4P2P/5KP1/8 w - - 0 30,1419,advancedPawn advantage endgame long promotion sacrifice
+2026-11-07,hXpY7,3r4/p5k1/6P1/1p6/2ppKPR1/8/PPP3P1/8 b - - 0 41,1434,advancedPawn crushing endgame long rookEndgame
+2026-11-08,6973v,6k1/p4pp1/6qp/2p2r2/8/2P1QPrP/PP2B2K/R5R1 b - - 4 29,1525,attraction mate mateIn2 middlegame sacrifice short
+2026-11-09,PdZMQ,r2qk2r/3bbp1p/3p2P1/p1p1p3/1p2P2N/1P1P2n1/1PP1N1PP/R1B2RK1 w kq - 0 17,1611,advancedPawn attackingF2F7 mate mateIn2 middlegame short
+2026-11-10,KFtOS,rn2kb2/p1qb1p2/1p1ppQp1/4N3/B2pn3/8/PPP1KPP1/4R3 w q - 2 22,1493,attackingF2F7 deflection long mate mateIn3 middlegame
+2026-11-11,bp9yG,8/8/3Pp3/4r1k1/7p/5p2/2R4K/8 w - - 0 52,1514,advancedPawn crushing deflection endgame long pin promotion rookEndgame
+2026-11-12,HUS0j,8/1p6/4p3/p1PpPP2/P2k2K1/8/8/8 b - - 0 46,1377,crushing endgame pawnEndgame short
+2026-11-13,9JpLi,r4r1k/5p1p/p1pnb3/4q3/2p1PR1Q/2P3R1/P1P3PP/6K1 w - - 6 22,1430,attraction kingsideAttack long mate mateIn3 middlegame sacrifice
+2026-11-14,kwp25,r4k1r/pbp3p1/1p1q3p/3N4/4Q3/8/PPP3PP/R6K w - - 4 20,1661,advantage long middlegame
+2026-11-15,EV1xV,rb3rk1/1p3pp1/p2qb2p/3p3n/3N3Q/1BNP3P/PPP3P1/R1B2RK1 b - - 0 18,1337,advantage fork long opening
+2026-11-16,eYgM1,8/kp4Q1/2n5/4P3/3p2K1/3q1NP1/8/8 b - - 0 47,1432,crushing deflection endgame short
+2026-11-17,2MKll,6k1/ppp4p/2qp2p1/5r2/1P1Q1P2/7K/P7/4R1R1 b - - 0 26,1462,endgame killBoxMate mate mateIn2 short
+2026-11-18,zwOPf,6r1/pp1q3Q/3bk1r1/3p1N2/4pP1P/8/P5P1/R4RK1 w - - 3 37,1343,crushing deflection middlegame short
+2026-11-19,WTpbH,3r4/pp6/2b1p1k1/7p/2PN2r1/1P1R2P1/P6K/5R2 w - - 5 33,1765,advantage endgame sacrifice short
+2026-11-20,OVctY,3k4/p2p1p2/B2Pp1p1/2R1bq2/3n4/4B3/PP3PPP/5RK1 b - - 0 23,1821,advantage discoveredAttack middlegame short
+2026-11-21,uOLGM,8/1p1R4/p4k1p/q1r1pp1P/8/5P2/PpP2Br1/1K1R4 w - - 4 35,1701,blindSwineMate endgame mate mateIn2 short
+2026-11-22,fRZdo,1k1r4/ppp5/8/PN2p1pp/5p2/5P2/q3r1PP/2R3QK w - - 1 29,1421,endgame mate mateIn2 queensideAttack short
+2026-11-23,zS9za,1rbq2k1/p1p1rn1p/1p4p1/3N2bn/4P2B/7P/PPP3P1/R2QR1K1 w - - 0 19,1880,crushing discoveredAttack kingsideAttack long opening
+2026-11-24,xfCkk,5k1r/p3pp2/Q4bp1/4q3/8/3B2P1/P1P4P/1R3R1K b - - 0 26,1877,attraction crushing middlegame veryLong
+2026-11-25,dlDGk,3r1r1k/1bpp2pp/p2n1p2/1p2N3/3P1R2/1B6/PPP2PPP/4R1K1 w - - 0 22,1332,kingsideAttack mate mateIn2 middlegame pillsburysMate sacrifice short
+2026-11-26,TINXt,1k3r2/p1p5/1p2p1N1/3pq3/2P1n1p1/3QP1P1/PP3PK1/5R1R b - - 2 29,1355,attraction long mate mateIn3 middlegame sacrifice
+2026-11-27,ZfFKw,r2q1rk1/bb3ppp/p3p1n1/1p6/5n2/1NNQ1BB1/PPP2PPP/R4RK1 w - - 5 17,1645,advantage middlegame short
+2026-11-28,PKKAj,r4rk1/bp3pp1/2pp3p/p3pN1b/P3Pq2/2PP1N2/1P1Q1PK1/R2B1R2 b - - 7 20,1714,crushing middlegame short
+2026-11-29,7GGzA,1Q6/6pk/5p1p/pQ2p3/P3P2K/3Pq3/6PP/8 b - - 2 38,1757,endgame long mate mateIn3 queenEndgame
+2026-11-30,VCvxx,3q1r1k/5p1p/3N4/2p1p3/1p3Q2/3P3P/2r3P1/5RK1 w - - 0 28,1819,advantage endgame fork short
+2026-12-01,JLzAX,7r/1R1Qrq1k/6pp/8/8/1P3PB1/1P5P/3R3K b - - 0 43,1842,advantage long master masterVsMaster middlegame xRayAttack
+2026-12-02,rDLMm,7k/1p4bP/1Q1p4/1P3r2/4nP2/8/P1P5/1K6 b - - 1 29,1733,attraction crushing endgame fork long sacrifice
+2026-12-03,uIqMv,r4rk1/pR4bp/2pq2p1/3bpp2/8/2BPQ3/2P1NPPP/5RK1 w - - 2 26,1518,attraction crushing fork long middlegame
+2026-12-04,JfdTo,3rn3/pp4k1/6pp/1P3p2/P1B1p3/4P1BP/1bRr1PPK/2R5 w - - 6 33,1674,attraction crushing fork long middlegame sacrifice
+2026-12-05,PMeSG,4k2r/1b2ppb1/p5p1/1p2PN1p/2r5/P1N1q3/1PP3PP/3R1R1K w k - 0 21,1858,anastasiaMate deflection hangingPiece mate mateIn5 middlegame pin veryLong
+2026-12-06,8Ugjy,r1b1kb1r/ppqn1n1p/2p1pp2/3p1N2/3P1P2/2NB4/PPP1QPPP/R3K2R w KQkq - 2 11,1338,advantage deflection middlegame short
+2026-12-07,L3qst,5k2/ppp2p2/8/5N1P/3Pr3/2r5/P5RK/8 w - - 1 42,1720,advancedPawn crushing endgame veryLong
+2026-12-08,7UkqX,6k1/pR3R1p/2n3p1/3q4/3r4/Q6P/6P1/7K b - - 0 30,1335,advantage deflection endgame veryLong
+2026-12-09,ZVOZ1,r2q1rk1/2p3bp/p4pp1/1pN5/8/4Q3/PPn2PPP/RN3RK1 w - - 2 20,1675,advantage fork middlegame short
+2026-12-10,1fnHn,r4rk1/pp2bppp/3pbn2/3Np1B1/2PpP3/3P4/PP1qBPPP/RR4K1 w - - 0 13,1496,crushing hangingPiece intermezzo middlegame short
+2026-12-11,p5AUw,r3rb2/R1pk3p/5pp1/2Pb1p2/3N4/4P2P/3N1PP1/2R3K1 w - - 5 26,1711,advantage long middlegame
+2026-12-12,1HVAi,r5k1/bbpp1pNp/pq6/1p1P4/1P2Q3/P4N2/1B3RPP/R5K1 b - - 0 21,1435,crushing fork long middlegame
+2026-12-13,AzS40,r1r3k1/4Pp2/p2R2pb/1p5p/8/5N2/5PPP/1R4K1 w - - 1 35,1607,advantage endgame master pin quietMove short
+2026-12-14,csH3D,rnb1qbkr/ppp1p1pp/3pP3/3n2N1/8/5Q2/PPPP1PPP/RNB1K2R w KQ - 1 9,1504,advancedPawn kingsideAttack mate mateIn2 opening short
+2026-12-15,0mbCl,2rq1rk1/1b3ppp/np2pn2/3pN3/1PP2B2/P1Q3P1/4PPBP/2R1K2R b K - 5 16,1424,advantage discoveredAttack middlegame short
+2026-12-16,AfeyL,1r5k/2q3p1/p4r1p/1np4P/3P4/3R1NQ1/6K1/1R6 w - - 0 38,1519,capturingDefender crushing middlegame short
+2026-12-17,JoLs4,6r1/p2q1p1k/2pb1p2/2p5/3pR1rN/3P4/PPPBQP2/R6K b - - 3 22,1878,clearance kingsideAttack mate mateIn2 middlegame sacrifice short
+2026-12-18,E5lDC,rnb2knN/p1Npb2p/1p6/6pQ/2BP1q2/8/PPP3PP/R5KR b - - 1 15,1619,advantage fork middlegame short
+2026-12-19,us7Pm,1q2b2k/6p1/3b3p/3pN3/3P1Q2/B6P/6PK/8 w - - 1 37,1711,attraction crushing discoveredAttack endgame fork long
+2026-12-20,cwIHg,2r5/8/5p1p/4kPp1/R1p1r3/P4KP1/8/2R5 w - - 5 42,1411,crushing defensiveMove deflection endgame rookEndgame veryLong
+2026-12-21,dSVxJ,5r1k/1b5p/4q1p1/np2P3/2pQ4/P2pR1NP/1P4P1/4RB1K b - - 0 38,1655,attraction kingsideAttack long mate mateIn3 middlegame pin
+2026-12-22,TWu49,rn3rk1/5pbp/bp2pnp1/p1p5/3BP3/2P2B2/PP1N1PPP/RN1K3R w - - 0 13,1808,crushing discoveredAttack long opening
+2026-12-23,vPU9B,r2qr1k1/ppp2ppp/2n5/4P3/1bBP4/5Q2/PPP3PP/R1B2RK1 b - - 0 12,1491,crushing fork middlegame short
+2026-12-24,VLdy3,R3n1k1/6pp/5p2/2B5/3P4/1pq3P1/4b1BP/6K1 w - - 0 34,1525,backRankMate endgame mate mateIn2 pin short
+2026-12-25,ZL1LK,2rq3k/pp2b1p1/7p/2P3n1/8/1PN1Q3/P1P3PP/3R1NK1 b - - 2 23,1710,advantage long middlegame pin sacrifice
+2026-12-26,h2FIo,4r1k1/ppp2ppp/3b4/8/7q/1P3Q2/PB1PNPP1/1R3K2 b - - 2 26,1720,crushing middlegame short
+2026-12-27,gToH6,8/3r1kpp/1P3p2/1N1p4/8/4PKP1/5P2/8 w - - 0 39,1391,advancedPawn advantage attraction endgame fork long
+2026-12-28,5b1xI,2R5/p4kpp/1p4r1/3bp1PB/3Ppp1P/BP2q3/P5PK/8 w - - 0 34,1833,endgame mate mateIn2 pin short
+2026-12-29,ITogZ,8/3pn3/p4P2/1p6/3k2r1/5R2/PP5K/8 w - - 0 30,1865,advancedPawn advantage deflection endgame hangingPiece long master pin promotion
+2026-12-30,Fou31,r2q1rk1/pp4pp/2n1bP1n/8/3PBb2/PP1QP1PP/1B2N3/R5K1 w - - 0 22,1838,advancedPawn crushing kingsideAttack middlegame short
+2026-12-31,wbs1b,r3kbr1/1ppb4/p1np1q1p/4p1p1/4Pp2/P1NP3P/1PP2PPN/R1BQ1RK1 w q - 2 12,1513,advantage exposedKing fork long middlegame
+2027-01-01,NroKD,1k5r/ppr3R1/P2nq3/1P5p/4p3/5p2/2Q2P2/4K3 w - - 0 39,1384,advancedPawn endgame long mate mateIn3
+2027-01-02,pHLyK,2kr3r/pp4p1/8/2bNBp2/8/6P1/PPP3PN/R3R2K b - - 2 23,1412,attraction mate mateIn2 middlegame pillsburysMate sacrifice short
+2027-01-03,XMvZZ,r1bq1rk1/pp4p1/2n1p1PR/2ppn3/5P1b/2NP4/PPP3B1/R1BQ1KN1 w - - 0 16,1547,attraction kingsideAttack long mate mateIn3 middlegame sacrifice
+2027-01-04,GfeGi,r3kb1r/1pp2pp1/p1p5/8/3pN1pq/5P2/PPP2P2/R1BQR1K1 w kq - 1 15,1842,discoveredCheck doubleCheck mate mateIn2 middlegame short
+2027-01-05,SQ1iH,6k1/2Qp2qp/2n2pp1/p1P5/8/5p1P/r4PP1/3R2K1 w - - 0 32,1373,advantage endgame long
+2027-01-06,k5WPK,2kr3r/ppq2pp1/2p1pN2/8/3P1bB1/2N2Q2/PPP2PP1/R4RK1 b - - 0 15,1697,discoveredAttack discoveredCheck kingsideAttack mate mateIn4 middlegame veryLong
+2027-01-07,WLAL7,5Q2/p1N2p1k/1p4pB/2p1n2p/7b/3P4/PPP2PPK/4r3 b - - 5 26,1435,endgame mate mateIn2 pillsburysMate short
+2027-01-08,yGucZ,6k1/8/1Q4p1/P2pqp2/4n2r/2r5/5PP1/R3R1K1 w - - 0 42,1756,crushing fork middlegame short
+2027-01-09,8Upjr,1r4k1/q4pp1/2p1p2p/2P5/3PP1P1/2B1bP1P/6Q1/R6K b - - 4 41,1375,crushing endgame exposedKing fork long sacrifice
+2027-01-10,lwApk,3r2k1/2p3pp/3p4/pQb1p3/4P2P/5P2/qPP1N1P1/2KR3R b - - 0 20,1366,mate mateIn2 middlegame pin queensideAttack short
+2027-01-11,F8JwL,7r/6k1/1p2p1n1/pP1pP3/P2P1BP1/2PQ2K1/8/8 b - - 2 42,1329,attraction crushing deflection endgame fork long sacrifice
+2027-01-12,U0bYn,4R3/p2r3k/2Q3p1/5pP1/1P1q4/P3R1p1/6P1/6K1 b - - 2 43,1836,clearance endgame long mate mateIn3 sacrifice
+2027-01-13,1FTMO,2r3r1/8/pR3p2/1p1p1P2/4k3/1Pp5/P1P5/2K2R2 w - - 0 33,1784,endgame long mate mateIn3 rookEndgame
+2027-01-14,VE2n0,r4rk1/2qbn2p/3p1bp1/2pPppB1/1pP1P3/5N2/1P1N1PPP/R2Q1RK1 w - - 2 18,1862,crushing middlegame short
+2027-01-15,x8bOS,7k/p6p/r5p1/1p2R3/3P4/P1p5/1PP4P/6K1 b - - 1 37,1343,advancedPawn crushing endgame long rookEndgame
+2027-01-16,GjZtt,6r1/8/1P3K2/5p2/4kP2/2R1P2p/8/8 b - - 0 50,1534,advancedPawn crushing endgame rookEndgame short
+2027-01-17,YsjA5,7k/p5pp/P1p5/1p6/1P1P1P2/2P4q/4p2R/4Q2K b - - 9 49,1475,advancedPawn endgame mate mateIn2 promotion short
+2027-01-18,qNQR7,5k2/pR4Rp/2p5/3p1p2/1P6/P3rP1P/6KP/3r4 b - - 3 34,1520,crushing endgame long rookEndgame
+2027-01-19,cl1Vd,3rk2r/1R2pp1p/p7/1b4b1/1B5p/5P2/PP3KPP/3R4 w k - 1 21,1562,advantage attraction long middlegame skewer
+2027-01-20,v1A7B,8/2K5/P5R1/8/8/r4k2/6p1/8 b - - 2 53,1642,advancedPawn advantage deflection endgame promotion rookEndgame short
+2027-01-21,74fvj,8/8/pkp4p/1p4p1/3RPb2/PP3P1P/1K4P1/8 b - - 3 37,1805,crushing endgame pin short
+2027-01-22,M5kUm,6k1/5rpp/1rp5/1pN5/pN1P1b2/8/1P1R2PP/3R2K1 b - - 0 32,1505,crushing fork middlegame short
+2027-01-23,5TX81,7r/6k1/1P6/1r6/5R2/4p3/6P1/4RK2 b - - 0 44,1500,advantage deflection endgame long rookEndgame
+2027-01-24,EgGpl,r1b1k2N/pppp2Qp/5n2/4p3/2Bnq3/8/PPPP2PP/RNB3KR b q - 0 11,1314,fork mate mateIn2 middlegame short
+2027-01-25,LLTB8,4r1k1/4rp2/2p2Rp1/p6p/2BP3P/1P4b1/P5N1/7K w - - 0 37,1382,advantage endgame pin short
+2027-01-26,aMnjm,8/2q5/6k1/p3b3/P3Nn2/2P5/5PP1/2QR1K2 b - - 3 38,1796,crushing endgame fork long
+2027-01-27,O9n1e,rn1k3r/pp2b1pp/3qBp1n/4p3/8/5Q2/PPPP1PPP/RNB1K2R b KQ - 4 11,1547,advantage long opening
+2027-01-28,zgUma,8/4k1p1/1p2n3/1P2Q3/4P1P1/2B1qp2/1K6/8 w - - 0 48,1394,crushing deflection endgame exposedKing long
+2027-01-29,FLipg,5rk1/pQ3Rbp/1p2p1p1/8/8/6P1/rq4PP/5R1K w - - 1 28,1697,clearance deflection long mate mateIn3 middlegame
+2027-01-30,qMT4k,8/5R2/3p1b1k/7p/5K2/6RP/8/4r3 b - - 0 49,1723,crushing endgame long master skewer
+2027-01-31,Hqv5r,r6r/pp1bkp1p/2n1pp2/1B1p4/1q6/4N3/P4PPP/2R1QK1R w - - 12 23,1713,crushing middlegame pin short
+2027-02-01,nCjr0,2r1k2r/ppq1pp1p/3p2pB/3P4/3bPPn1/1Q6/PP4PP/RN3R1K w k - 3 17,1666,advantage fork middlegame short
+2027-02-02,My427,4r1k1/pp4b1/2p2ppp/5p2/3PrB1P/1PP2qP1/P1Q2PN1/3RR1K1 b - - 1 27,1858,advantage collinearMove long middlegame
+2027-02-03,sDJtS,8/5ppk/4p2p/4P3/3p3P/pRrP1N2/P4PP1/5K2 b - - 2 26,1534,advancedPawn crushing endgame short
+2027-02-04,4zNJr,5qk1/p3b1pp/1r2p3/2p5/3Pn3/1BPQ4/P1PB2PP/R5K1 b - - 1 24,1438,advantage middlegame short
+2027-02-05,t5Jj1,3N4/p6R/1p3kp1/2p2p2/7P/4bB2/1r3PK1/8 w - - 2 36,1629,crushing endgame master masterVsMaster short superGM
+2027-02-06,GqrUs,6kr/p2p1p1r/2p2Qp1/1p2P3/2qP2RP/8/P4R2/7K w - - 2 41,1483,endgame mate mateIn2 pin short
+2027-02-07,FVgMr,3r2k1/p1R3pp/1p6/3pN3/3P4/1Q1KPP2/1P6/6rq w - - 2 27,1507,endgame long mate mateIn3 sacrifice
+2027-02-08,YKcVB,rn1qk2r/ppp2ppp/8/2bn1P2/2B1pP2/2N4P/PPPP4/R1BQK1NR b KQkq - 0 8,1386,mate mateIn2 opening short
+2027-02-09,mIdVV,8/pp3pkp/4q3/3b3p/3P4/7P/3Q1PP1/4R2K b - - 4 37,1386,endgame mate mateIn2 pin short
+2027-02-10,1iFu6,5k2/3R2pp/1Bp2pb1/8/5PP1/r1n5/2P4P/6K1 w - - 5 28,1557,advantage endgame fork long
+2027-02-11,MF5gM,3rk1nr/1pp2p2/p3B3/4Q2p/4P1p1/2P4q/PP5P/R1B3KR b k - 0 19,1343,kingsideAttack mate mateIn2 middlegame short
+2027-02-12,WN32c,4k3/5R2/4K3/p6p/4N1p1/8/7r/8 w - - 8 58,1854,endgame mate mateIn2 short vukovicMate
+2027-02-13,5yfkV,2R5/1k3p2/N5p1/5q2/1K1B4/8/8/8 w - - 4 41,1875,endgame mate mateIn2 operaMate sacrifice short
+2027-02-14,6ojQY,6r1/1Qp3rp/pnBk1p1p/4p3/1P1P4/2P2NPq/P4P2/3R1RK1 b - - 0 32,1801,kingsideAttack long mate mateIn3 middlegame sacrifice
+2027-02-15,Zrusn,8/8/6p1/1p4k1/p1b2R2/P1BrpPKP/1P6/8 w - - 0 59,1527,endgame mate mateIn2 pillsburysMate short
+2027-02-16,5kKcs,4rk2/2r3bQ/pq2p1p1/1p1p2P1/2n1PB2/1BP2P2/PP6/R3K2R b KQ - 2 24,1344,crushing discoveredAttack middlegame short
+2027-02-17,gjBXr,6r1/p6k/1pQ1Npp1/8/3P4/K1P5/PP6/5q2 w - - 4 47,1771,anastasiaMate endgame long mate mateIn3
+2027-02-18,cM8BS,5r1k/pp5n/2p5/5p2/1q1rPR1Q/8/PP3P1P/6RK w - - 2 30,1370,attraction mate mateIn2 middlegame sacrifice short
+2027-02-19,AsNO6,4Qbk1/4Rp1p/3p2p1/q7/1p1P4/5P1P/1P3P2/6K1 b - - 1 33,1444,crushing endgame long
+2027-02-20,Iwy0s,rn1q3r/pp3kpp/2pbbn2/8/3P4/1QN2N2/PP3PPP/R1B1K2R w KQ - 2 10,1826,advantage deflection opening short
+2027-02-21,DaBNO,2k5/1R4p1/Q1p2p2/P1b1pP1q/3pP3/8/P1P3PP/6K1 b - - 3 41,1355,discoveredAttack discoveredCheck endgame mate mateIn2 short
+2027-02-22,cWYek,rnbq3k/pp2nr1p/2p1pp1Q/6pP/2BPP3/B1P2NR1/P4PP1/R3K3 b Q - 3 14,1741,crushing middlegame short trappedPiece
+2027-02-23,bzHuk,r1rqn3/5p1k/6p1/p2pBpQp/P2P4/1P5R/2P3PP/2R3K1 w - - 4 37,1479,long mate mateIn3 middlegame sacrifice
+2027-02-24,Q8MLU,8/1P6/2Q4p/3K2pk/5q2/4p3/8/8 w - - 0 52,1753,advancedPawn crushing endgame long promotion queenEndgame
+2027-02-25,3WyTr,8/8/3pN2K/8/2kp3P/6R1/5r2/8 b - - 9 49,1371,advancedPawn crushing endgame fork promotion veryLong
+2027-02-26,op0Vr,5rk1/pp1q2b1/3PR1R1/7p/5p1P/5Q1K/PP6/8 b - - 0 34,1514,advantage capturingDefender endgame long pin
+2027-02-27,ZHdCh,r1bq1rk1/pp2bppp/2n5/3p4/3N4/1P4P1/P3PPBP/R1BQ1RK1 b - - 0 11,1615,advantage long master opening skewer
+2027-02-28,2xwuK,r2qr1k1/pp3pb1/3p1np1/2pP1bBp/2P1N2P/5B2/PP3PP1/R2QR1K1 w - - 1 15,1532,crushing discoveredAttack fork long middlegame
+2027-03-01,I8TiD,r2qk1nr/ppp1bppp/2b5/4N3/4P3/8/PPPP2PP/RNBQ1RK1 b kq - 0 8,1352,advantage fork opening short
+2027-03-02,sGhuY,R1b4r/p1P1qpk1/4p3/4N3/Q2Pp1p1/8/P4PP1/2R3K1 b - - 0 25,1673,crushing long middlegame skewer
+2027-03-03,lnnTA,4r1k1/pp2bppp/4p3/3pP3/q1rP1B1P/P5P1/1P1Q1PK1/1R2R3 w - - 1 25,1357,advantage fork middlegame short
+2027-03-04,gPSuR,8/6qP/8/kp2n3/p3Q3/5P2/6P1/6K1 w - - 5 81,1519,advancedPawn crushing endgame long promotion
+2027-03-05,vqWbd,3r4/1p4pk/p1p1rp1p/P1Pp3R/1P1Pn1Pq/3NP2P/2R3QK/8 b - - 1 36,1855,attraction capturingDefender crushing fork middlegame sacrifice veryLong
+2027-03-06,O82Si,5rk1/p1p2pbp/1r4pn/8/2BqQ3/7P/PP3PP1/R1B2RK1 w - - 0 16,1514,advantage master middlegame short
+2027-03-07,IZta3,8/2p3pp/1pn2k2/p7/3N4/P1P5/1P3PPP/6K1 b - - 2 25,1774,advantage endgame knightEndgame long
+2027-03-08,n1t8K,2rq1r1k/p2b1ppB/2p5/1p1p2b1/3P4/2N1P3/PPQ2P2/2KR3R w - - 2 20,1418,attraction discoveredAttack discoveredCheck kingsideAttack mate mateIn2 middlegame sacrifice short
+2027-03-09,UIV6z,2r5/2p5/1p1p4/3P4/P1P1k3/2K1p3/5r2/3Q4 w - - 6 52,1608,advantage endgame fork queenRookEndgame short
+2027-03-10,IlGzQ,r4rk1/6pp/p1pqp3/1p6/3P4/2P3Pn/PP2QPKP/R1B1R3 b - - 1 21,1610,advantage fork middlegame short
+2027-03-11,MvbiV,r1b5/p2n2kp/1qp3p1/4p3/2B1Pr2/2Q2N2/PP4PP/3RK2R w K - 2 19,1537,crushing deflection fork master middlegame veryLong
+2027-03-12,PowHH,1R6/8/4p3/3pPk1p/5P2/5K2/8/6r1 w - - 0 52,1362,crushing endgame long rookEndgame skewer
+2027-03-13,EImHk,r7/p3R1pk/2p2p1p/P2q4/3n2P1/6Q1/1r3B1P/5RK1 w - - 0 37,1728,advantage middlegame short
+2027-03-14,vMNs9,r4rk1/pp1n1ppp/2p1b3/2n1P3/2p2B2/2N5/PqB1Q1PP/R4R1K w - - 0 16,1536,advantage discoveredAttack middlegame short
+2027-03-15,70Uen,3rkbnr/pQp2ppp/1p3q2/6B1/8/5NP1/PPn1PPBP/RN3K1R b k - 4 11,1664,mate mateIn2 opening short
+2027-03-16,pHwK2,r2q2k1/1b1n2b1/p4rQ1/1p2p1N1/8/2N1P3/PP3PP1/R3K2R w KQ - 3 20,1754,attraction kingsideAttack mate mateIn2 middlegame pin sacrifice short
+2027-03-17,Mqe1i,4Q3/b6p/p7/1p4P1/6k1/3P4/PPP1pr2/R5K1 b - - 7 38,1821,crushing discoveredAttack discoveredCheck endgame short
+2027-03-18,ZSZMC,Bn6/2k5/p1p2bp1/8/4P3/1bP3P1/1P3r2/2KR3R w - - 2 24,1335,advantage fork long middlegame skewer
+2027-03-19,NMOlK,rr4k1/5p1p/4p1p1/p7/2RP4/1qP4P/Q4PP1/R5K1 w - - 0 28,1623,crushing endgame long
+2027-03-20,TH0aA,5rk1/2p3p1/1pp1pq2/p7/2PP4/P4r1R/1PQ2PPP/6K1 w - - 0 26,1386,crushing endgame intermezzo long pin
+2027-03-21,cBbKE,2k1r3/ppp3R1/2p5/7p/1PP3b1/2NP4/P3N1r1/3KR3 b - - 0 27,1433,crushing discoveredAttack middlegame short
+2027-03-22,yEZwx,5rk1/pp3rB1/2p2bQ1/4p3/4p3/8/PP2qRK1/8 w - - 0 32,1549,discoveredAttack discoveredCheck mate mateIn2 middlegame short
+2027-03-23,15agt,8/6pk/6qp/1p3Q2/8/2P5/Pr4PP/5RK1 b - - 1 33,1434,crushing deflection endgame long
+2027-03-24,otxbx,2r2rk1/pp3p1p/4pb2/q2p1p2/1n1P2P1/P1P2N1P/1P1N1P2/1QKR3R b - - 0 16,1900,crushing deflection long middlegame pin queensideAttack sacrifice
+2027-03-25,qqN7f,5k2/p4p1p/8/1p2pq2/2n3RP/2B2B2/5PP1/6K1 w - - 2 30,1753,advantage clearance endgame master pin veryLong
+2027-03-26,x10WJ,2R5/p4P1p/8/2bk4/5P2/5K2/P1pr3P/8 w - - 0 46,1849,advancedPawn attraction crushing endgame promotion short
+2027-03-27,fjYW4,7r/1pp3k1/p1np2P1/5P2/1P2Pp2/P2P4/2PK4/7R w - - 4 29,1595,crushing deflection endgame short
+2027-03-28,rNuuT,5rk1/p6p/2Qp2p1/2p3q1/4Pr2/1P1P3P/P1P3P1/R4RK1 b - - 0 22,1422,crushing deflection endgame kingsideAttack long
+2027-03-29,HQXyY,6rk/2pq1p2/pp1p1P1P/3PbnQ1/PPP1N3/8/5P2/5K1R w - - 3 33,1638,advancedPawn collinearMove discoveredCheck doubleCheck exposedKing kingsideAttack long mate mateIn3 middlegame sacrifice
+2027-03-30,girA2,4r2k/6b1/4B1p1/2q4p/1p5P/4Q3/PPP3P1/2K1R3 b - - 1 32,1684,attraction crushing endgame long pin
+2027-03-31,gykTM,5rb1/2k4p/3b1Rp1/1Bp5/6P1/pPB5/P1P5/1K6 w - - 1 31,1645,crushing deflection endgame short
+2027-04-01,QfCNA,8/2Q2ppk/4p2p/5q2/P7/3r2P1/4RBKP/8 b - - 0 49,1736,crushing endgame fork short
+2027-04-02,eLIYA,2kq4/ppp2Q2/1n5p/8/3B4/3B1p2/PP3PrP/4RK2 b - - 1 22,1724,attraction long mate mateIn3 middlegame sacrifice
+2027-04-03,SOQjY,1r3k2/1p2b1p1/3q1np1/1Pp1B1N1/2P3P1/4PP1R/5K1Q/3q4 w - - 0 34,1843,attraction mate mateIn4 middlegame sacrifice veryLong
+2027-04-04,Vc9BK,r2Bk2r/ppp2pp1/2n4p/2b1p3/4n3/2NP1P1P/PPP5/R2QKB1R b KQkq - 0 11,1638,mate mateIn2 middlegame short
+2027-04-05,FvTaL,r5k1/1p3ppp/p4n2/1N6/8/PP5P/Rnr2PP1/1N3RK1 w - - 2 24,1542,advantage middlegame short
+2027-04-06,TREho,r4kr1/1pp2q2/p4p2/8/8/P1N1Q1P1/1PP5/2K1R3 w - - 6 31,1868,clearance crushing endgame pin short
+2027-04-07,iQZoc,4r1k1/6pp/Pp6/4p3/r7/5B1P/5PP1/4R1K1 w - - 1 31,1603,advantage endgame fork short
+2027-04-08,ZQXCo,1r1q2k1/b4r1p/2b2p1Q/1p1Np2P/1p2B1P1/P7/8/3R1R1K w - - 0 31,1409,crushing kingsideAttack long middlegame
+2027-04-09,vuSHh,5rr1/pq6/3k3p/1B2p3/2PpRb2/3P1Q2/P4P2/5R1K w - - 4 31,1333,crushing discoveredAttack middlegame short
+2027-04-10,gVPqs,4Rr1k/pp3Qbp/6p1/2q5/8/1B5P/P4PP1/6K1 w - - 5 23,1702,endgame mate mateIn2 sacrifice short xRayAttack
+2027-04-11,ECagC,R5r1/1ppknp1p/4p1p1/8/1nP4P/1q1P1NP1/1B1P1PB1/2KQ3R b - - 2 21,1448,mate mateIn2 middlegame queensideAttack short
+2027-04-12,BJmdC,1kr5/p1r2pbp/Qp2p3/1P2Pp2/2qP4/5B2/5BPP/R5K1 w - - 6 28,1716,mate mateIn2 middlegame queensideAttack short
+2027-04-13,YH1G7,8/6kp/2pR2p1/2Pbpp2/8/4K2P/6P1/8 w - - 3 39,1527,advancedPawn crushing endgame long sacrifice
+2027-04-14,cJvHg,3kr3/1R1n3p/2pp1q2/p7/8/7P/P1P2QP1/6K1 w - - 1 27,1502,crushing endgame short
+2027-04-15,hc9LK,7k/6rp/8/2R5/2P5/1p1P3P/5PP1/6K1 b - - 0 34,1485,advancedPawn crushing endgame long quietMove rookEndgame
+2027-04-16,oQsDX,3r4/pp3pk1/2pq2p1/4p1Q1/4P3/1P2PP1R/P1P5/2K5 b - - 2 25,1710,endgame mate mateIn2 queensideAttack short
+2027-04-17,pZwRO,6k1/2p5/p3r1p1/1p1pP3/2nP1rP1/2P3p1/P1Q3P1/1B3RK1 b - - 2 28,1382,attraction crushing endgame fork long
+2027-04-18,nLOIh,7k/6pp/1p3P2/p7/P1r5/1q3RRP/3r2PK/8 w - - 0 38,1379,advancedPawn endgame mate mateIn2 queenRookEndgame short
+2027-04-19,P7bzp,5rk1/pp2P1pp/8/2P4b/1PN1p3/P6P/4p1PK/R4r1R b - - 0 28,1420,clearance crushing endgame short
+2027-04-20,xmk9j,5k2/p4qp1/P4p1p/3Qp3/6P1/7P/5PK1/8 w - - 1 43,1717,crushing deflection endgame fork queenEndgame short
+2027-04-21,o627s,4rrk1/p5p1/2n2p2/1ppqp2Q/8/P1BP3P/1PPK1P2/R5R1 w - - 0 22,1363,attraction kingsideAttack long mate mateIn3 middlegame sacrifice
+2027-04-22,prDWa,1r5k/5Rq1/1nBp2p1/3P3p/P7/7r/1P1Q3P/1K3R2 b - - 3 35,1669,crushing master middlegame short
+2027-04-23,35mBg,3k3r/1b1p1ppp/p4n2/2rP4/qp3P2/3B4/PPP1Q1PP/1K1RR3 w - - 2 18,1416,crushing fork master middlegame short superGM
+2027-04-24,WhpDi,8/2b2q1k/pp3p1P/3p1N2/P3b1Q1/1P4PR/2r1p3/6K1 w - - 0 40,1766,advancedPawn discoveredAttack discoveredCheck exposedKing master mate mateIn4 middlegame promotion veryLong
+2027-04-25,fdg8p,7r/2b2q2/1p3kp1/p2p4/4QP2/1BP3P1/3B2K1/8 w - - 0 38,1867,crushing endgame short skewer
+2027-04-26,0mTuM,2rq3r/pB3pk1/4p1p1/2b1P3/5P2/2N5/PP2Q1PP/R4R1K b - - 0 22,1872,attraction kingsideAttack mate mateIn2 middlegame sacrifice short
+2027-04-27,9L5SI,4r2k/p4pRp/3p1P2/2p5/1p2r3/1Pq5/P1P3QP/1K5R w - - 1 32,1516,attraction endgame mate mateIn2 sacrifice short
+2027-04-28,1EB8y,8/1p2k2p/3p2p1/2PPp3/1P1n4/6P1/3K2BP/8 b - - 0 44,1521,advantage endgame exposedKing long master
+2027-04-29,W2itj,5rk1/p1R1Qppp/8/8/q7/Pr6/5PPP/4R2K w - - 3 30,1392,attraction endgame long mate mateIn3 sacrifice
+2027-04-30,5iYMS,4k3/p2q2pQ/8/3P4/7K/6P1/P6P/8 b - - 2 39,1484,crushing discoveredAttack endgame master queenEndgame short
+2027-05-01,O6Dlt,r1b1k2r/ppp2ppp/2qp3n/2b1P3/5Q2/2NB4/PPP2PPP/R1B1K2R w KQkq - 0 10,1761,crushing opening pin short
+2027-05-02,gbEBx,3r4/k4P1p/p2bB3/q1pQ2P1/8/3P4/1R5P/7K b - - 1 39,1767,crushing endgame fork short
+2027-05-03,ZJJf6,1r1rB2k/5Qp1/p2p3p/2p5/P2bPP2/3R2P1/2P3KP/1q6 w - - 1 30,1892,attraction kingsideAttack long mate mateIn3 middlegame sacrifice
+2027-05-04,k7LkR,2r1q1k1/p4rpp/1p3pN1/2b1pP1Q/4R3/7P/PP3PP1/R5K1 w - - 2 24,1592,attraction kingsideAttack long mate mateIn3 middlegame sacrifice
+2027-05-05,DkwKl,1r1r2k1/Q4ppp/3p4/3Bp3/4Pq2/3b1P2/PPPR2PP/3K3R b - - 0 24,1648,advantage long middlegame sacrifice skewer
+2027-05-06,IXX3J,rnb2r2/ppp3k1/1n4p1/2Q1P2p/3P3q/2P5/P1P2PPP/R1B1KB1R w KQ - 3 14,1729,advantage attraction deflection opening short
+2027-05-07,arMYj,5rk1/rpp1n1p1/4p2p/5BNb/p2q4/5R2/PPP2PPP/2K4R w - - 0 20,1741,deflection discoveredAttack kingsideAttack long mate mateIn3 middlegame
+2027-05-08,TGym0,r2q1rk1/pp1n2pp/8/2bpP3/5P2/3QB3/PP4PP/R4RK1 w - - 0 17,1545,crushing long middlegame
+2027-05-09,VVaAX,rn3rk1/3bqpbp/p5p1/2pQ4/B7/2P2N2/PP3PPP/RN3RK1 b - - 0 14,1816,advantage long opening sacrifice trappedPiece
+2027-05-10,e1RWz,1k1r4/p5R1/1p5p/3pP3/P2P3n/4B3/1P6/6K1 b - - 0 29,1555,advantage endgame fork short
+2027-05-11,PDZcR,6rk/1R6/5p2/p7/4p1rB/4P2Q/4q3/5R1K b - - 0 38,1742,exposedKing long mate mateIn3 middlegame
+2027-05-12,PB3Yo,8/p1b2p1k/1p1p2p1/2p1r1n1/2P5/7P/PP3PB1/3RB2K w - - 8 35,1631,advantage endgame fork short
+2027-05-13,cpDZd,3k4/7r/R5p1/3Pppb1/1PP2P2/3p4/8/3BK3 b - - 0 29,1326,crushing deflection endgame exposedKing long master
+2027-05-14,ahTCW,r1bqk2r/pp3ppp/5n2/3p4/1b1P4/2N5/PP3PPP/R1BQKB1R w KQkq - 3 10,1447,crushing fork opening short
+2027-05-15,1arg5,4k3/Q2b1p1p/4p3/3p4/4PR2/1Bb5/1rPr4/2KR4 b - - 0 30,1707,attraction deflection long master masterVsMaster mate mateIn3 middlegame operaMate
+2027-05-16,DbEuQ,b2rr1k1/p2npp1p/P2p2p1/2p5/2B1q3/2Q2N1P/1PP2PP1/R4RK1 w - - 0 20,1719,advantage attraction fork long middlegame sacrifice
+2027-05-17,XFQFl,3r3r/pppkbQpp/2np4/3Np3/4P3/3P3P/PP1N1P2/2n2K2 w - - 0 19,1386,deflection mate mateIn2 middlegame short
+2027-05-18,e7tX0,r1b1k1nr/p2p1ppp/4p3/8/1b1q4/1Q3N2/P2BPPPP/RN2KB1R b KQkq - 1 9,1469,advantage opening short
+2027-05-19,RwmDf,r3kb1r/pp4pp/2p3n1/5n2/2BqNB2/8/PPP2PPP/R3R1K1 w kq - 0 17,1816,discoveredCheck doubleCheck mate mateIn2 middlegame pillsburysMate short
+2027-05-20,r8CFF,r2qkb1r/4pppp/p4n2/n2p1b2/1Q1P1B2/2N1P3/PP3PPP/R3KBNR b KQkq - 2 9,1751,advantage defensiveMove long opening
+2027-05-21,R5Qcs,8/6k1/2p3p1/3pbq2/8/7Q/5P2/5K1R w - - 10 35,1782,endgame mate mateIn4 veryLong
+2027-05-22,guqoF,6k1/5pp1/P3p2p/2p5/2P4P/2rq2P1/R5K1/2R5 w - - 0 36,1483,advancedPawn advantage endgame queenRookEndgame short
+2027-05-23,9oy8Z,6k1/R3p3/3p1pp1/7p/1r3B1K/3Q2PP/5P2/7q b - - 3 31,1410,deflection endgame fork long mate mateIn3
+2027-05-24,oKDU0,6k1/5p2/Q2q3p/6p1/8/2P1P2P/1r3PP1/R5K1 b - - 0 35,1348,advantage deflection endgame short
+2027-05-25,Bpsqd,8/8/1q6/8/6k1/6P1/b2B3K/5R2 w - - 0 42,1420,crushing endgame long
+2027-05-26,9RcX6,5k2/pp3p2/5Np1/3N2Pn/P1P2P1P/1P5b/5r2/3R3K b - - 2 33,1407,endgame mate mateIn2 operaMate short vukovicMate
+2027-05-27,MBiql,4r2k/4qQp1/6Pp/p2pr3/1p6/1P6/P1P5/1K1R3R w - - 12 37,1419,advancedPawn discoveredCheck doubleCheck endgame long mate mateIn3 promotion sacrifice
+2027-05-28,MJ5MM,8/5p2/5kp1/5b1p/3N3P/r5P1/3KRP2/8 b - - 22 48,1372,crushing endgame fork short
+2027-05-29,eVyVZ,5r1k/1pp2r1p/p1qpNP2/4pp2/2P3Q1/1P6/1P4PP/5R1K w - - 0 28,1735,advancedPawn endgame fork long mate mateIn3 promotion sacrifice
+2027-05-30,7zB3C,8/p2r2pk/1p1bQ2p/3p4/P2P4/1P6/5PPq/2R2K2 w - - 1 36,1364,crushing endgame fork short
+2027-05-31,9NAGy,8/6k1/6p1/p7/P1PbR2r/5K2/7r/3R1B2 b - - 9 50,1656,crushing deflection endgame master short
+2027-06-01,FgTCi,6r1/pp1kb1r1/1Pp1pp1p/5p2/1P1P4/2NpP3/3Q1PPP/RR4K1 b - - 0 22,1659,advantage long middlegame
+2027-06-02,KOeXP,8/RPK5/7k/5pp1/7p/8/1r6/8 w - - 0 43,1434,crushing endgame rookEndgame short
+2027-06-03,A7nAo,8/6pp/6b1/3P4/5QPk/4PP2/p6K/4q3 w - - 1 47,1559,discoveredAttack discoveredCheck endgame mate mateIn2 short
+2027-06-04,hGtS5,r4b2/pppn3k/3pqP2/7p/8/4r2P/PPP3Q1/2K2RR1 w - - 4 26,1832,exposedKing long mate mateIn3 middlegame
+2027-06-05,LBC3Q,6k1/6p1/P5Rp/1r6/5PP1/2p5/8/K7 b - - 0 41,1526,advancedPawn crushing endgame rookEndgame short
+2027-06-06,PixQB,r4rk1/1p4pp/2np1B2/q1p2p2/7P/1PPB1N2/bK1Q1PP1/R3R3 b - - 0 18,1878,discoveredAttack long mate mateIn3 middlegame
+2027-06-07,rxCMc,1k1r3r/2p2p2/2Q3p1/2NpPn2/P2P2R1/4q3/1BP4p/R6K b - - 0 25,1582,fork mate mateIn2 middlegame short
+2027-06-08,raBOU,4KR2/pp6/2r4k/3Nn3/2P5/8/PP6/8 b - - 4 55,1860,advantage deflection endgame fork long
+2027-06-09,5Orys,k6r/1pB2p2/p7/3p3p/2q5/5P2/2Q2P2/2K4R b - - 1 36,1429,crushing endgame long master pin
+2027-06-10,vCwaP,3R4/5k2/6p1/1p2Pp2/4pP2/P3q3/K7/7R w - - 2 39,1308,endgame mate mateIn2 queenRookEndgame short
+2027-06-11,zmhM6,5r1k/8/p7/1pR5/6Qq/3P3P/P1P2P1K/8 b - - 0 34,1871,crushing endgame fork short
+2027-06-12,em0Qs,2b1Rrk1/5q1p/2N3pb/B1Pp4/1P1P1n1P/P7/3Q1PP1/4R1K1 b - - 0 34,1415,crushing discoveredAttack middlegame short
+2027-06-13,H5nTS,6k1/1R3Rp1/6Q1/P1q2p2/8/4p3/6P1/5K2 b - - 0 57,1355,endgame long mate mateIn3
+2027-06-14,5ZvOh,4r1k1/p6p/2Qn2p1/3p2Pq/3P4/8/PP6/2K2RR1 b - - 0 34,1339,advantage endgame pin short
+2027-06-15,TzwwI,r2qk2r/ppb2p2/2p3p1/4Pb1p/4BP2/6P1/PPP1Q2P/R1B2RK1 b kq - 0 18,1637,crushing interference kingsideAttack middlegame short
+2027-06-16,ihiWY,r1bqrb2/2p2pk1/1p3pP1/p7/3P4/2PB4/PP2NPP1/R1B1K2R w KQ - 1 18,1327,advancedPawn master mate mateIn2 middlegame short
+2027-06-17,DTIkj,r5k1/pb3p1p/1p1p2p1/2pPq3/2Pb4/1PN3PP/P2Q1PB1/4R1K1 b - - 3 21,1626,advantage middlegame short
+2027-06-18,SEa4I,r5k1/pp1q2pp/3b1r2/3p4/3Bp3/1P3bPP/P2N1P1K/2RBQ1R1 b - - 0 24,1521,attraction mate mateIn2 middlegame pillsburysMate sacrifice short
+2027-06-19,bjxIZ,r1b2rk1/p5pp/5p2/1P1qp3/3p4/3B2P1/PP1Q3P/1K1RR3 w - - 0 21,1630,advantage middlegame short skewer
+2027-06-20,pIwhc,5rr1/pq5p/1p1k3p/1Pp1R3/P2pQ3/5N1P/5PP1/R5K1 b - - 2 28,1632,advantage middlegame pin short
+2027-06-21,ssIGD,r1b2rk1/p1p2ppp/1np5/2b5/4B3/1P6/PBPP1PPP/R3K1NR b KQ - 1 13,1683,advantage middlegame pin short
+2027-06-22,LWrjq,r1bq1b1r/3kp1pN/p1np1n2/1pp4Q/4PP2/8/PPPP2PP/RNB2RK1 w - - 1 10,1479,advantage discoveredAttack middlegame short
+2027-06-23,uYK57,8/5p2/4k2p/p1p2p1P/1pP2KP1/1P6/P7/8 w - - 0 37,1727,crushing endgame pawnEndgame short
+2027-06-24,M3S3p,3r4/8/6k1/1p2P1b1/P1p1p1P1/4P2r/1P1BKR2/2R5 b - - 0 40,1520,attraction crushing endgame fork long skewer
+2027-06-25,irdBO,r1b1kr2/p1pp1qp1/2n2n1p/1pbNp3/2B1P3/8/PPPP1PPP/R1BQK2R w KQq - 0 10,1363,advantage discoveredAttack fork opening short
+2027-06-26,d4mQ4,2kr3r/pppqbpp1/5n2/3P2B1/1nP3bp/P1N2N2/1P2BPPP/RQ2K2R b KQ - 0 14,1812,advantage middlegame short
+2027-06-27,zWgNY,1r1r3k/7p/1P1p4/3Pbp2/6RR/3Q1P2/4KP2/2q5 w - - 0 38,1616,attraction mate mateIn4 middlegame sacrifice veryLong
+2027-06-28,yFn5O,rn4kr/1b1qbNpp/p2p4/2pn4/2p5/4PQ2/PPPP2PP/R1B2RK1 w - - 4 14,1682,clearance kingsideAttack mate mateIn2 opening sacrifice short
+2027-06-29,AqTTh,6R1/r7/2p2r2/p2pk3/P7/1P4p1/8/1K3R2 w - - 6 69,1345,advantage deflection endgame rookEndgame short
+2027-06-30,NGbaC,2r2rk1/pR3pp1/4pB1p/6q1/2QP4/2P4P/P3RPP1/6K1 b - - 0 24,1663,crushing middlegame short
+2027-07-01,Pe9Of,1r2r1n1/p3p1k1/3pp1p1/6P1/2p1P3/1Pq2P2/P1PR3Q/2K4R w - - 0 23,1837,crushing middlegame short skewer
+2027-07-02,YBpCv,3r3k/p5p1/1p4Qp/8/8/P3pPR1/BP3qPP/6RK b - - 1 33,1302,attraction endgame mate mateIn2 sacrifice short
+2027-07-03,fCP8d,8/6p1/PR3p1p/5P2/kP2P3/5Pr1/8/K7 b - - 0 48,1833,endgame exposedKing long mate mateIn3 rookEndgame
+2027-07-04,k3x9O,6rk/1pq4p/4Q2B/2Pp4/3b4/8/p6P/5R1K w - - 0 33,1463,attraction endgame mate mateIn2 operaMate sacrifice short
+2027-07-05,Ez0I9,5rk1/R5pp/1p1p4/3Pp1b1/1P4P1/P3p1P1/5P2/4BK2 b - - 1 30,1496,advancedPawn crushing endgame long pin
+2027-07-06,FehWp,3r2k1/2p2pp1/1pnr1q1p/p1p1p3/4BPQ1/P1PP3P/1P4P1/4RRK1 w - - 2 22,1617,advantage discoveredAttack middlegame pin veryLong
+2027-07-07,jxlRt,r2qk2r/pb2bp2/2p1pn2/1N4B1/2pP4/6P1/PP3PBP/R2QK2R b KQkq - 0 14,1828,advantage fork middlegame short
+2027-07-08,6Kz8Z,1k6/1pp5/pqp5/8/8/r7/2P5/2K1RQ2 w - - 4 37,1600,advantage endgame fork short
+2027-07-09,inI5f,5r1k/pbp3rq/1p1p4/2nPp3/2P1P2Q/P1P2N1P/5PPB/3RR1K1 b - - 0 29,1729,advantage middlegame pin short
+2027-07-10,9nMbr,5r2/pp1r3k/2q1pQpp/3bP3/1P4R1/P7/6PP/3R3K w - - 0 32,1545,deflection fork long mate mateIn3 middlegame
+2027-07-11,PQCPn,5k1r/p1p4p/8/1pb1pP2/3q3P/5Q2/PPP2PP1/2K4R w - - 1 19,1323,attraction crushing deflection endgame exposedKing long
+2027-07-12,JgvK9,2k4r/ppp1n1pp/4p1q1/1PPr4/8/B4Q1P/P4PP1/R4RK1 b - - 1 20,1706,advantage interference middlegame short
+2027-07-13,oORaJ,2k4r/pp5p/5Bp1/2p5/1nP2P2/4q3/PQ1rB1PP/1R5K w - - 2 23,1760,advantage fork middlegame veryLong
+2027-07-14,dMeb9,r3kn1r/2q3pp/2p2n2/pb6/Qp1P4/1B2P2P/PP3PP1/RNR3K1 w kq - 7 20,1402,advantage opening short
+2027-07-15,PdZjh,5rk1/1pp3pp/2nb1q2/4p2B/2n1r3/P3B2N/2P2P2/R2Q1K1R w - - 4 22,1357,advantage fork long middlegame
+2027-07-16,IR7VA,2k5/2p5/1p6/2n4P/5N2/p1P5/r5P1/5R1K w - - 0 40,1683,advancedPawn advantage defensiveMove endgame long
+2027-07-17,dwlVU,5qrk/3n1p1p/3ppPpQ/2pN2P1/1pPnPR2/1P6/3N3P/6K1 w - - 5 37,1646,attraction kingsideAttack long master mate mateIn3 middlegame sacrifice
+2027-07-18,wumPE,2RQ4/p3r1p1/1p2qnkp/3p4/3Pp3/P3N1P1/1P2PPKP/8 b - - 8 30,1605,advantage endgame master short
+2027-07-19,2z8nP,3rkb1r/pp2pp1p/2n1b1p1/4q3/5n2/6P1/PPP2PBP/RNB1QRK1 w k - 0 13,1738,crushing opening short
+2027-07-20,4O9nS,1k6/pp3p1r/2P3p1/Q1P1p3/6q1/7P/P5P1/7K w - - 0 37,1460,advancedPawn deflection endgame long mate mateIn3
+2027-07-21,pEwuI,1r3rk1/3p1p2/p5pR/1p4Q1/2pq4/3P4/PP5P/2K3R1 w - - 0 27,1415,endgame long mate mateIn3 sacrifice
+2027-07-22,u9zKW,2k5/2p5/4R3/2N5/8/7r/6r1/1R1K4 b - - 14 47,1375,attraction crushing endgame exposedKing skewer veryLong
+2027-07-23,Lkh9D,4r1k1/1pR2p1p/p7/1q1b2Nr/6Q1/P3P1P1/1P3PP1/5RK1 b - - 4 26,1395,attraction deflection kingsideAttack long mate mateIn3 middlegame
+2027-07-24,GgNxt,8/6p1/p1p3kp/P7/2PP4/7P/6P1/6K1 b - - 2 40,1394,crushing endgame long pawnEndgame
+2027-07-25,cXfh2,2k3r1/ppp5/4p3/4b3/2P1Q1nP/7p/PP3P2/R4RK1 b - - 0 24,1839,advantage discoveredAttack discoveredCheck endgame short
+2027-07-26,0j0TV,8/1p4p1/p1b1R2p/P1N2kp1/1r6/5P2/6PP/6K1 w - - 1 32,1318,crushing endgame fork long
+2027-07-27,pn2ZK,8/pp4p1/2pp4/4p1k1/4Prq1/P2PQ1p1/1PP2rR1/1K5R w - - 2 30,1388,crushing endgame pin short
+2027-07-28,cMC2z,5rk1/4qp2/2b3pP/4r3/p1Bp4/R5Q1/1PP3P1/7K w - - 0 30,1429,mate mateIn2 middlegame pin short
+2027-07-29,BFhzL,8/ppk5/8/2p2B2/8/2pR1K1P/5P2/6r1 b - - 3 37,1608,advancedPawn crushing defensiveMove endgame long
+2027-07-30,F9HmR,r3k2r/pppqppbp/5p2/3P1b2/1n1P4/1QN1PN2/PP3PPP/R3KB1R b KQkq - 2 9,1728,advantage castling defensiveMove fork long middlegame
+2027-07-31,73GR3,r1b2k1r/pp2qpp1/2p1p3/1Bb1P1p1/8/2P1PQ2/PP4PP/3R1RK1 w - - 0 16,1359,deflection mate mateIn2 middlegame sacrifice short
+2027-08-01,ZG8GN,rnbqk2r/pp3ppp/4Pn2/2b5/8/6P1/PP2PP1P/RNBQKBNR b KQkq - 0 6,1773,attackingF2F7 crushing deflection opening short
+2027-08-02,JCrcd,8/1PR5/4K3/1r4k1/7p/8/8/8 w - - 0 69,1704,advancedPawn crushing deflection endgame master promotion rookEndgame short
+2027-08-03,n8exb,r2qkbnr/1b3ppp/p3p3/2pP4/8/3P4/RPPBNPPP/1N1Q1RK1 b kq - 0 11,1627,advantage opening short
+2027-08-04,foKn7,2k4r/2p5/pp1b4/5N2/4Kp2/P1P4r/5B2/R1R5 b - - 1 35,1801,crushing long middlegame skewer
+2027-08-05,Dt5mP,3r4/5P2/8/4R3/8/2K2k2/4p3/8 w - - 6 67,1676,crushing endgame master masterVsMaster rookEndgame short
+2027-08-06,Nfvuo,r3r1k1/pb3ppp/1p6/n1pq2N1/8/1P1QP3/P1P3PP/R4RK1 w - - 0 18,1404,crushing kingsideAttack middlegame short
+2027-08-07,xzkvO,r1bk1r2/pp1pn2p/2nN1pp1/2Q5/2B1PP2/4B3/P1P2KPq/8 w - - 0 20,1876,mate mateIn2 middlegame sacrifice short
+2027-08-08,LAdfc,r1b1r1k1/pp1q1p1p/6p1/3Nbp2/8/1P5P/P2Q1PP1/4RRK1 w - - 2 19,1481,advantage kingsideAttack middlegame sacrifice short
+2027-08-09,X0zNc,5r1k/1p4p1/p6p/8/P6B/7P/1P1Qq1P1/3R3K b - - 1 28,1616,advantage deflection endgame short
+2027-08-10,3mBiS,r4rk1/3pp3/p5p1/2n2p1p/3P3P/4KQP1/5P2/q4B1R w - - 0 27,1507,advantage discoveredAttack middlegame short
+2027-08-11,Rb7dC,2k3rr/ppp2p2/4N3/n4B2/P7/qP3P1p/2P5/3QR2K w - - 1 28,1703,backRankMate discoveredAttack discoveredCheck mate mateIn2 middlegame short
+2027-08-12,lYCZf,1nbqkb1r/r3pppp/p4n2/1ppB4/4P3/2N2N2/PPP2PPP/R1BQK2R w KQk - 0 8,1316,attackingF2F7 crushing deflection discoveredAttack opening short
+2027-08-13,Y9vvu,8/2q5/5nkp/1p3Np1/1P6/3Q2P1/5PPK/8 b - - 11 55,1382,crushing endgame veryLong
+2027-08-14,WN44v,r3k2r/ppp1qppN/2n5/1N1p1b2/3Pn3/2PQP1P1/PP3PP1/R3K2R w KQkq - 1 14,1456,advantage discoveredAttack long middlegame skewer
+2027-08-15,b0g2j,r5k1/3R1rp1/p2Bp1p1/8/8/P1R5/1P3bPP/7K w - - 2 26,1490,attraction crushing endgame fork long
+2027-08-16,Pph4n,3r2k1/b4ppp/p3p1n1/P2pq1BQ/8/2r4R/5PPP/R4K2 w - - 0 26,1738,kingsideAttack long mate mateIn3 middlegame pillsburysMate sacrifice
+2027-08-17,fauwQ,rnb2rk1/ppp3p1/4p1P1/4Pp2/3Pq3/5QP1/PP6/RN4KR w - - 2 20,1511,attraction kingsideAttack long mate mateIn3 middlegame sacrifice
+2027-08-18,4ARDV,3r2k1/5p1p/5pp1/1p6/1B2K2P/1PR5/6r1/7R b - - 2 28,1803,crushing endgame short skewer
+2027-08-19,1kwiX,2k2r2/p6p/2P3p1/5p2/8/8/PP3P1b/K2Q1Bq1 w - - 1 32,1371,endgame mate mateIn2 short
+2027-08-20,cAX8Z,2r5/3kb2p/2p1q1rn/3pP2R/8/1Q5P/P3B1P1/2R3K1 w - - 1 27,1802,advantage long middlegame pin sacrifice
+2027-08-21,LEpPr,4k3/1R2P3/5p2/6p1/1P2P2p/5P2/1r6/4K3 b - - 2 38,1445,advancedPawn crushing endgame long rookEndgame
+2027-08-22,mUly2,r6r/1p1qb1k1/p2p2p1/2p1p1Q1/P2pn3/BP1P2NP/2P3P1/R4RK1 w - - 0 20,1882,crushing deflection middlegame pin short
+2027-08-23,PYhtb,6R1/p1k2p1p/2p5/4P3/N7/2B4b/1PPK4/5q2 w - - 7 34,1460,endgame long mate mateIn3 morphysMate
+2027-08-24,PMXBq,3r2k1/3P1pp1/2P4p/4Q3/5q2/7P/1p3PP1/4R1K1 b - - 0 40,1345,advancedPawn crushing endgame master promotion short
+2027-08-25,N9jYH,8/2p4p/3p4/6k1/6P1/4q3/7K/5Q2 w - - 0 40,1804,endgame mate mateIn2 queenEndgame short
+2027-08-26,HS82K,3R4/6kp/p4rp1/8/3Q4/2P5/1P5q/K7 w - - 8 44,1445,crushing defensiveMove deflection endgame long
+2027-08-27,EwJ2R,8/1ppQ1Rpk/1b5p/p2P4/1P6/K7/P1q4P/8 b - - 0 37,1821,endgame mate mateIn2 short
+2027-08-28,p5kof,6r1/p2n1r2/1p2qpk1/2p1p3/P2pP3/3P2P1/1PP2K2/R2Q3R w - - 0 31,1514,mate mateIn2 middlegame short
+2027-08-29,RgdsR,8/r2R1p2/1k2p1b1/4P1p1/2P4p/1B6/1KP4P/8 w - - 0 39,1495,crushing deflection endgame short
+2027-08-30,piaWb,r3r1k1/3bqpp1/2p4p/pp2N3/8/P2P3P/BPP1Q1P1/5RK1 w - - 1 19,1606,crushing fork middlegame short
+2027-08-31,xpsgC,8/8/5R1K/1p1k4/r7/2P4P/8/8 b - - 0 52,1811,crushing endgame long rookEndgame
+2027-09-01,BA3vj,8/5p2/5k2/Q7/5Pp1/6q1/8/7K w - - 0 41,1787,crushing discoveredAttack endgame exposedKing long queenEndgame
+2027-09-02,Veavb,r6k/1q2Q1pp/p6P/6P1/1B3P2/1P6/P1p5/2K4b w - - 1 28,1709,advancedPawn endgame long mate mateIn3 promotion
+2027-09-03,XSOnn,8/3q1Bbk/3N2pp/2B1p3/2Q5/3P2P1/1r2rPKP/8 w - - 1 37,1452,crushing discoveredAttack discoveredCheck middlegame sacrifice veryLong
+2027-09-04,XhBDj,2kr3r/ppp5/8/3p4/3q2p1/1Q1B2b1/PP5P/2R1R2K w - - 0 23,1668,advantage discoveredAttack middlegame short
+2027-09-05,hduEz,8/8/8/5k2/3np3/4P1K1/5P2/8 w - - 0 70,1390,crushing endgame long quietMove zugzwang
+2027-09-06,PBj2D,3r4/8/2pN1kp1/2rb3p/7P/3BRPK1/5P2/8 w - - 0 47,1786,advantage endgame fork short
+2027-09-07,Oytaj,5r1k/6p1/7p/3Q4/1PpR1q2/P1P4P/2r3P1/4R1K1 b - - 5 33,1496,crushing endgame fork short
+2027-09-08,JOjjd,3q1rk1/p4p1p/1p3np1/3p1b2/2r2P2/2BQ2P1/PP4BP/3R1RK1 w - - 2 20,1615,capturingDefender crushing discoveredAttack long middlegame
+2027-09-09,bettw,3r2k1/5pp1/4p2p/p1b1P2P/Pp4P1/5P2/1P2N3/2KR4 b - - 1 26,1457,crushing deflection endgame long queensideAttack
+2027-09-10,9fkxf,r4kr1/1b2qp1R/1pp1p3/p7/3P4/Q7/PPP2PP1/1K5R w - - 5 28,1615,attraction crushing middlegame pin sacrifice short
+2027-09-11,V9eaj,5rk1/p1p1rpp1/1b4qp/5Q2/1P1p4/P2B3P/6P1/3R1R1K w - - 4 30,1784,advantage deflection kingsideAttack long middlegame
+2027-09-12,qQgQ5,1k6/1p6/p2p4/3P2PR/2r1Bp2/4bP2/P1R3K1/4r3 b - - 2 39,1815,advantage endgame fork long master
+2027-09-13,CtAph,r1b3k1/ppp5/4p1p1/4n1rR/3qN3/5PP1/P2NK1P1/7R w - - 0 25,1611,kingsideAttack mate mateIn2 middlegame short
+2027-09-14,vuxya,4r1k1/1p2Rp1p/p1bp2p1/6P1/2nN1B1P/2P5/P1P5/6K1 w - - 1 32,1417,advantage endgame master short
+2027-09-15,u1zOd,1k5r/pp2bp2/8/5Q2/3Pp3/Pq6/8/3RKR2 w - - 2 31,1579,crushing endgame fork short
+2027-09-16,duTa8,2r2r1k/1b3p2/pq2p2p/1p1nNP2/3P4/P1BB4/2Q2K1P/2R3R1 b - - 0 25,1793,capturingDefender crushing middlegame short
+2027-09-17,47yIX,4k3/p4p1p/2p5/PP1p1n2/8/8/8/7K w - - 0 41,1521,advancedPawn advantage endgame knightEndgame promotion veryLong
+2027-09-18,I6AEv,6k1/1R5p/p5p1/6r1/r2p2N1/5P1P/1P4P1/6K1 w - - 0 32,1369,crushing deflection endgame short
+2027-09-19,iqlrw,r1b2rk1/pp3p1p/5qP1/6R1/2B5/8/PPP3PP/2K4R w - - 0 22,1671,advancedPawn discoveredCheck doubleCheck long mate mateIn3 middlegame promotion
+2027-09-20,vN5yu,r1b1k2r/1pp1bpp1/4p3/p3P3/3q4/P1NPB1p1/1P2BPP1/R2Q1RK1 b kq - 1 17,1742,attraction kingsideAttack long mate mateIn3 opening sacrifice
+2027-09-21,h6YUH,r1bBk2r/pppp2pp/2n5/2bN1p2/2P1n3/3P4/PP3PPP/R2QKBNR b KQkq - 0 8,1493,attackingF2F7 mate mateIn2 middlegame short
+2027-09-22,aKUbA,1k1r3r/2p1qpb1/BN1p2p1/3n4/3Q1P2/4B2p/PPP5/1K2R1Nb w - - 1 20,1804,clearance mate mateIn2 middlegame queensideAttack sacrifice short
+2027-09-23,pg0AZ,r4rk1/2q2ppp/b1nbpn2/p2pN3/P1pP1P2/1pP1P2R/1PBN1QPP/R1B3K1 w - - 0 16,1629,crushing kingsideAttack middlegame sacrifice short
+2027-09-24,pMmTi,3q1rk1/2rn1b2/2p3pb/pp1p1p2/3P3Q/2P2N1P/PPBN1PP1/4RRK1 b - - 2 22,1664,advantage middlegame short
+2027-09-25,i8mhc,8/8/5p2/5P2/3P1kPR/3r3P/7K/8 b - - 0 45,1703,crushing endgame long master rookEndgame
+2027-09-26,Z3GE6,1k3r2/1p2p3/3p1rPR/pP1Pp1Q1/P3P3/1P3P2/6P1/1R2KBq1 b - - 4 28,1668,advantage middlegame short
+2027-09-27,V3WlJ,r3r1k1/5ppp/p2b1P2/1p1p4/6Q1/P1N1B2q/1P3P1N/R3R1K1 b - - 2 24,1822,crushing kingsideAttack middlegame short
+2027-09-28,2LR1Y,5r2/1b5p/p2p2pP/1p1rkp2/3R2P1/2P2p2/PP2B3/3R2K1 w - - 0 32,1854,advantage endgame long
+2027-09-29,vrTid,4r1k1/5pp1/4q1np/1Q2p3/p2B1P1P/6P1/1P6/4R1K1 w - - 0 31,1884,advantage endgame short
+2027-09-30,1s1GR,6k1/p5p1/2pQp2p/4Pr2/8/4q2P/PP1R2PK/8 w - - 5 26,1440,crushing deflection endgame fork long
+2027-10-01,AOR7P,5k2/6p1/2Q2n1p/q2p4/8/2P2NP1/5PP1/6K1 b - - 2 29,1806,endgame mate mateIn5 veryLong
+2027-10-02,jf44o,r1rq2k1/5p2/ppn1RPpB/8/8/7P/PPQ2PP1/2R3K1 b - - 0 26,1507,advantage fork long middlegame
+2027-10-03,YmrMO,3R4/1p3Q2/p1b3pk/7p/6P1/1P2q2P/P5B1/3R3K b - - 0 33,1384,endgame mate mateIn2 pin short
+2027-10-04,wTNto,r2q4/4Q3/p4Pkb/1ppb2p1/3P3R/1P5P/P5P1/6K1 w - - 2 31,1777,attraction endgame long mate mateIn3 sacrifice
+2027-10-05,kG18e,r4r1k/1p3pNp/p1np1Bp1/q7/8/8/PP3PPP/R2bR1K1 w - - 0 18,1747,discoveredAttack discoveredCheck kingsideAttack mate mateIn2 middlegame short
+2027-10-06,YOwlP,2b2rk1/p4pbp/4p1p1/q2p4/1r6/3QB3/P3BPPP/1R3RK1 w - - 0 20,1612,advantage middlegame short
+2027-10-07,49xhs,8/p7/1p6/4pkp1/P2r3p/1P1BRK1P/6P1/8 b - - 13 44,1758,attraction crushing endgame exposedKing fork long master sacrifice
+2027-10-08,wCuTj,1r1q1rk1/pppbb1pp/3p1n2/3N1NB1/1nP5/6P1/PP2PPBP/RQ3RK1 b - - 4 13,1809,advantage opening short
+2027-10-09,5xmnr,r2qr3/p1p2k1B/1pb1p3/3nP3/3P2P1/2P5/P1Q2P2/R1b2RK1 w - - 0 22,1328,epauletteMate long mate mateIn3 middlegame
+2027-10-10,rVOfr,r2qk1r1/pp1bppQp/3p1np1/2p1n1N1/2B1P3/3P4/PPP2PPP/RN2K2R w KQq - 5 11,1361,attackingF2F7 fork mate mateIn2 opening short
+2027-10-11,9IEQM,2r3k1/2Rb1ppp/p1r1p3/1p1p4/1P3P2/5P2/P3B2P/2R3K1 w - - 4 27,1770,crushing endgame short
+2027-10-12,Rtw2E,6k1/p6p/1p2Pr1q/8/4Qp2/4bP2/6PP/3R1R1K b - - 0 32,1494,attraction endgame mate mateIn2 pillsburysMate sacrifice short
+2027-10-13,YfM2u,8/R3R3/5k2/3b1rpp/2p5/6K1/PPP4P/8 b - - 3 31,1607,crushing discoveredAttack discoveredCheck endgame exposedKing veryLong
+2027-10-14,B3XN4,r1b3k1/ppb3pp/2p1p2r/2Pp1p1n/3P1P1q/P1N1P3/1P3QR1/R1B2NKB b - - 4 22,1900,attraction discoveredCheck doubleCheck exposedKing kingsideAttack long mate mateIn3 middlegame sacrifice
+2027-10-15,tj9M6,2r2rk1/pp3ppp/4p3/3pP3/3b3q/P1P2R2/1BQ2PPP/R5K1 w - - 7 27,1714,advantage long middlegame
+2027-10-16,VHoOL,2k4r/1pp3Qp/p2pR3/4n3/8/3P4/PqP3PP/4R1K1 b - - 0 22,1378,crushing discoveredAttack endgame short
+2027-10-17,Q4RfR,2r1rbk1/2q2ppp/p2pbn2/1p2n3/4PB2/P1N3Q1/1PPNB1PP/3R1R1K w - - 3 18,1830,advantage discoveredAttack master middlegame pin short
+2027-10-18,dfGKW,r4rk1/1b3pp1/p3p2p/4Pq2/8/2P3RR/P1PQ2PP/7K w - - 1 27,1823,attraction kingsideAttack long mate mateIn3 middlegame sacrifice
+2027-10-19,eljak,r2r2k1/1b6/p2q1pNb/5P1p/PP1NP1pP/3Q4/6P1/3R1RK1 b - - 0 29,1375,advantage attraction fork middlegame sacrifice veryLong
+2027-10-20,F02rC,r3n2k/1b1q2p1/p2p2p1/1pp2r2/3B4/1BN3Q1/PPP2PPP/R5K1 w - - 0 21,1642,crushing middlegame short
+2027-10-21,i51Li,r3r3/1bq2pkp/p3p1p1/1p4N1/4n1n1/1B1P2P1/PPP1Q2P/R4RK1 w - - 0 19,1337,crushing fork middlegame short
+2027-10-22,yhNOY,r2qk1nr/ppp2pb1/2n4p/4N1p1/2B2p2/2NP4/PPP3PP/R1BbR1K1 w kq - 0 11,1627,advantage discoveredAttack discoveredCheck opening short
+2027-10-23,9KFFQ,r1bqrbk1/pp3ppp/2pp1n2/2n2N2/4PP2/2NB2Q1/PPP3PP/R1B2RK1 w - - 7 12,1351,crushing deflection kingsideAttack opening pin short
+2027-10-24,VyyQW,1r3r2/1p5k/p2p3q/2p5/2P1pR2/1P1P3b/P2Q3P/5R1K w - - 2 27,1529,advantage attraction collinearMove deflection exposedKing master middlegame veryLong
+2027-10-25,mdFmW,rr4k1/1q3pb1/4p1pp/1Q6/N2P2P1/1PNRP2P/P1P2P2/1K5R b - - 8 25,1756,advantage hangingPiece long middlegame queensideAttack
+2027-10-26,rNPlH,r4rk1/pp1qpp1p/3p2p1/3Nb3/8/8/P4PPP/2RQR1K1 w - - 2 17,1455,advantage discoveredAttack kingsideAttack long middlegame sacrifice
+2027-10-27,5ez9Z,r3k2r/2q2ppp/p2bpnN1/3p4/8/1P1P4/PBP2PPP/RN1Q1RK1 b kq - 0 13,1567,crushing intermezzo middlegame short
+2027-10-28,qQP9V,8/8/p3p3/1p2P3/1PkPp2p/P3Pp1P/8/4K3 b - - 15 44,1340,advancedPawn crushing endgame exposedKing pawnEndgame veryLong
+2027-10-29,ipnJD,6k1/6pp/1Q1p4/1P1Pp3/2B3nq/4P2P/5RP1/6K1 b - - 0 24,1516,endgame long mate mateIn3
+2027-10-30,aJEag,rr5k/4R1pp/5p2/8/5P2/1q5P/p1Q3P1/R6K w - - 2 35,1647,crushing deflection endgame short
+2027-10-31,JbosC,r1bqr1k1/n1p2ppp/ppn1p3/3pP3/PB6/2PB3N/1P3PPP/R2QK2R w KQ - 1 15,1621,attraction crushing kingsideAttack opening sacrifice veryLong
+2027-11-01,04ahy,3r3k/6pp/4Qp2/1Pq5/P7/1P1r1n2/5PPP/R1R4K b - - 4 34,1501,crushing middlegame sacrifice short
+2027-11-02,kkypM,3r1r1k/1p2QppP/p7/6N1/P1P2Pb1/6P1/1q2nK2/4R2R w - - 0 25,1403,deflection fork long mate mateIn3 middlegame
+2027-11-03,NL3zU,r2r1k2/4q2Q/p6b/1p6/3n3N/P5P1/1P3P2/5K2 w - - 0 29,1627,fork master mate mateIn2 middlegame short
+2027-11-04,opLnd,8/P4R1p/q2bp1pk/2p1Q3/2P3P1/7P/5P1K/r7 w - - 1 37,1437,deflection endgame mate mateIn2 short
+2027-11-05,YibbB,r4k1r/pp3ppp/2q5/3QRP2/8/8/PP5P/RNB4K b - - 0 19,1398,advantage fork hangingPiece long middlegame
+2027-11-06,qiGRI,1q3r2/5p2/3p3k/2pP1Q2/1p6/5N1P/8/6K1 w - - 1 37,1825,endgame exposedKing mate mateIn5 veryLong
+2027-11-07,ZnUcE,1n3k2/1b3qbQ/4p2p/8/3p1P2/2pB3P/6P1/2B4K w - - 0 35,1826,crushing long middlegame pin
+2027-11-08,7Zzri,8/4Np1Q/4p1p1/2p3k1/2P2b2/P7/1r2qPPP/5RK1 b - - 0 41,1744,backRankMate deflection endgame mate mateIn4 pin sacrifice veryLong
+2027-11-09,D4hZJ,1Rb1q1rk/5p1p/2pp1PpQ/4P3/6R1/2n4P/r5BK/8 w - - 2 33,1477,attraction mate mateIn2 middlegame sacrifice short
+2027-11-10,bi0LA,r4b2/1pk1pN1p/1n1p4/p1pP1p1Q/qnP1b3/N3B3/PP2B1PP/2KR3R b - - 6 18,1562,mate mateIn2 middlegame queensideAttack short
+2027-11-11,5D8VB,6k1/2q1br1p/p2B1ppP/1p1Q2P1/4P3/8/PPr5/1K1R2R1 b - - 0 26,1534,advantage deflection long middlegame
+2027-11-12,oQFSD,Rr4k1/5ppp/8/8/Qr6/R6P/1q3PP1/6K1 w - - 6 30,1429,backRankMate endgame mate mateIn2 sacrifice short xRayAttack
+2027-11-13,kGYiL,8/8/3k1p2/1p3Pp1/2p3P1/P3K3/1P6/8 w - - 3 66,1864,crushing deflection endgame long pawnEndgame zugzwang
+2027-11-14,R3gWO,2R5/pp6/1kp4p/5B2/PKPr3b/8/1P6/8 w - - 7 28,1449,clearance deflection endgame long mate mateIn3 sacrifice
+2027-11-15,1FhTV,2r3k1/pbqn1Npn/1p5p/2ppN3/3P4/2P3P1/PPQ2PP1/4R1K1 w - - 0 22,1338,cornerMate kingsideAttack long mate mateIn3 middlegame sacrifice
+2027-11-16,DFYo6,4r1k1/p4qp1/2pb1nQ1/3p4/3P4/3B3R/2P1NPK1/8 w - - 7 29,1702,crushing deflection middlegame short
+2027-11-17,cHncy,5nk1/Q4p2/6pp/8/8/PP1Br3/2P2q2/1K3R2 b - - 1 33,1624,crushing discoveredAttack endgame short
+2027-11-18,clcRi,r4rk1/2p2ppp/p1Pq4/1p6/3N4/1P2P3/PB1P2QP/2K4n w - - 0 24,1542,advantage fork long middlegame
+2027-11-19,9FEbA,3Q4/8/5pP1/4pP2/2R1P3/1k1n4/6r1/1K6 b - - 0 51,1488,endgame master masterVsMaster mate mateIn2 short superGM
+2027-11-20,rDb5j,4r3/1p3pk1/p7/6P1/1P1P2p1/P1P5/5K2/4R3 b - - 3 35,1790,advancedPawn crushing endgame exposedKing long rookEndgame
+2027-11-21,gY8Yz,2r1k1r1/4q2p/p3B3/1pp2Q2/3n4/1P6/P1PP1PPP/R5K1 w - - 3 21,1436,advantage master middlegame short
+2027-11-22,vZ0TX,8/5p2/4p3/4P2p/5PpP/5PPk/4K3/8 b - - 0 52,1530,crushing endgame pawnEndgame short
+2027-11-23,F6A86,rn1k3r/ppp1bppp/3p2q1/3NP3/2B2pn1/3P1N1P/PPP2R1P/R1BQ2K1 b - - 0 11,1391,crushing discoveredAttack discoveredCheck opening short
+2027-11-24,aD8i6,2r3k1/1b3pp1/p3p2p/1p2q3/1P6/P2Q3P/5PP1/1B1R2K1 w - - 0 30,1555,endgame mate mateIn2 pillsburysMate sacrifice short
+2027-11-25,KDu5J,2rr4/3R1R2/1p2p2p/p1p1k3/6pN/2P3P1/b1K2PP1/8 w - - 1 27,1397,endgame mate mateIn2 short
+2027-11-26,WI0QR,6r1/p7/1pR1b3/4k3/5p2/1P6/P4P1P/2R4K b - - 4 30,1461,endgame fork mate mateIn2 morphysMate short
+2027-11-27,tN5iK,1k3r1r/ppp5/8/8/3p4/3P2pP/PPP1QqP1/R3R2K b - - 4 25,1539,advancedPawn discoveredCheck doubleCheck endgame long mate mateIn3 promotion sacrifice
+2027-11-28,yzhS3,5k2/p4ppQ/1p2p2p/4P1q1/2r2n2/8/6PP/1B1R3K w - - 11 32,1368,endgame mate mateIn2 short
+2027-11-29,mAcLg,7k/1Q2p1bp/p2p4/5p2/8/8/PPP1q1PP/2KR4 b - - 0 26,1584,deflection endgame mate mateIn2 short
+2027-11-30,AdNLI,r1b1k2r/ppp1nppp/2n5/3qP3/2PP1B2/5N2/P5PP/R2QKB1R b KQkq - 0 11,1358,advantage fork opening short
+2027-12-01,XkUsI,8/4N1pk/2qP3p/2PrQ3/8/6PK/5P1P/8 b - - 9 39,1439,crushing endgame short
+2027-12-02,vc0gx,5k2/5p2/4pnp1/pB6/P2P4/b4P2/2K4P/r1B3R1 w - - 2 27,1415,crushing discoveredAttack endgame short
+2027-12-03,F1Vgz,8/r3k1pp/2pRB3/1nP2p2/3Pp3/4P1BP/3q1PPK/8 w - - 3 33,1403,endgame exposedKing mate mateIn4 operaMate pillsburysMate veryLong
+2027-12-04,R6Qne,Q4qk1/6pp/4Pb2/p4P2/1p1p2N1/3R3K/PPr5/8 w - - 3 36,1709,deflection endgame long mate mateIn3 pin
+2027-12-05,mXJnY,r2qk2r/ppp3pp/4p3/3pPp2/4nPP1/3B1P1P/PPP5/R2QK2R b KQkq - 0 13,1438,mate mateIn2 middlegame short
+2027-12-06,kfe4c,r4rk1/ppp1bpp1/5n1p/4p3/3Q2qB/2P5/PP3PPP/RN2R1K1 w - - 0 14,1399,advantage middlegame short
+2027-12-07,EVDjA,8/p1p2k2/2p2p2/2P2p1p/1Pb2PqN/P2Rr1P1/7P/5QK1 w - - 2 35,1528,crushing discoveredAttack endgame fork sacrifice veryLong
+2027-12-08,bKEBY,3r2k1/Q3Rppp/8/1p1pN1q1/8/7b/PP3PP1/6K1 w - - 2 25,1551,attraction backRankMate discoveredAttack endgame fork long mate mateIn3 sacrifice
+2027-12-09,fOmXH,2r4k/6p1/5p2/8/3PB3/b1p1P3/5KP1/2R5 w - - 4 31,1364,crushing endgame master skewer veryLong
+2027-12-10,gibXi,rn1qk2r/p4pp1/bp1ppn1p/3p4/3P4/2PBPN2/PP1N1PPP/R2Q1RK1 w kq - 1 10,1803,crushing fork long opening
+2027-12-11,egKDA,r5k1/ppqbp3/2n3pp/8/3b4/7P/PP1BQ1P1/2R2R1K w - - 0 24,1645,crushing discoveredAttack exposedKing long middlegame
+2027-12-12,Du96H,r4kr1/1p4p1/2p2nqp/p2n4/P2P1B2/2P1Q3/1P3PPP/4R1K1 w - - 0 27,1404,mate mateIn2 middlegame short
+2027-12-13,rDmZh,2k5/Qp4p1/2q1p3/8/1P5p/P1PPRr1P/5PK1/5R2 b - - 0 31,1900,collinearMove discoveredCheck doubleCheck endgame mate mateIn2 short
+2027-12-14,3P2dq,2r3k1/p4p1p/3b2p1/3P4/5P2/2n1B1P1/q1Q2PBP/2R3K1 b - - 9 36,1892,crushing deflection discoveredAttack fork intermezzo long middlegame
+2027-12-15,mTDTV,6k1/p2P1p1p/1pQ3p1/8/8/1P2r1qP/P3r1P1/1R4RK b - - 0 32,1390,endgame mate mateIn2 sacrifice short
+2027-12-16,NC8wH,2n4k/5p2/1n1P2p1/2BP2Pp/1p2P2P/2b2N2/q1B5/3Q1K2 b - - 2 38,1393,advantage fork middlegame short
+2027-12-17,6JPjM,2kr2r1/p2bpp1p/1q6/3Q2Bp/2B1P3/2N5/PP3nP1/2K3N1 w - - 5 20,1854,crushing exposedKing middlegame queensideAttack skewer veryLong
+2027-12-18,o6h9Q,r1b1qk1r/pp1nb1p1/2p1pnQ1/6N1/3P4/2N1P3/PP3PPP/R3KB1R w KQ - 1 12,1366,mate mateIn2 opening short
+2027-12-19,FSeC8,6r1/3kb3/4R3/4K2P/p2P4/7P/PP6/8 b - - 0 41,1452,crushing deflection endgame short
+2027-12-20,TiNoj,1R6/8/1P4p1/8/6kP/1r3p2/5P2/6K1 b - - 1 46,1572,endgame long mate mateIn3 rookEndgame
+2027-12-21,QK5jL,8/1pp2pk1/p4pqp/2P3n1/1P1Q4/P3PP1P/1B4P1/6K1 b - - 0 31,1532,crushing endgame pin short
+2027-12-22,4Qyxm,8/2q2rk1/1pp1p2p/p1n1p3/P1Q1P1nN/2N3P1/1PPR1PK1/8 b - - 1 29,1457,crushing fork long master middlegame sacrifice
+2027-12-23,nkGnV,r6r/4Npk1/p2p1np1/3Pn3/qpp1P2Q/8/1PP1B2P/2K3RR w - - 1 25,1678,crushing deflection master middlegame pin short
+2027-12-24,0IPDv,r1b1k2r/1p3ppp/p1n1pn2/2bp4/P7/2N1PN2/1qPB1PPP/R2QKB1R w KQkq - 0 12,1861,advantage long middlegame trappedPiece
+2027-12-25,6ng51,2k2b1r/ppp4p/2b1q3/3p4/5p2/3Nr1P1/PP2B2P/R2QR1K1 w - - 0 24,1759,advantage middlegame pin short
+2027-12-26,DXHlI,6K1/R7/7k/6pp/7P/8/p7/5r2 w - - 0 56,1561,endgame mate mateIn2 rookEndgame short
+2027-12-27,tzPNp,2k3r1/ppb5/2p1p2p/4n3/1PP1P3/P5r1/5RB1/R1B2NK1 b - - 1 22,1762,arabianMate clearance exposedKing kingsideAttack long mate mateIn3 middlegame sacrifice
+2027-12-28,kaoDL,8/4kp2/2B2p2/4p2p/P1NbP3/3n2P1/2R2r1P/3K4 b - - 1 32,1845,advantage attraction endgame exposedKing fork long
+2027-12-29,2tsky,r4rk1/ppp2ppp/3p4/4pP2/2P2b1q/1P1P1R2/1P1N2PP/R2Q3K w - - 4 21,1633,advantage fork middlegame short
+2027-12-30,uuFuJ,r1b1r1k1/pp1nq1pp/2p5/5p2/3p4/3P1BP1/PPP1QP1P/2K1R1NR b - - 3 14,1407,crushing discoveredAttack middlegame short
+2027-12-31,urfgK,2Q5/p7/1p6/1k2NK2/3b4/8/8/3q4 w - - 9 48,1516,endgame mate mateIn2 short
+2028-01-01,NjgWp,8/8/1kp2b2/p1p1p1p1/P1P2pP1/KPBP1P2/8/8 b - - 9 44,1626,advancedPawn bishopEndgame crushing endgame long sacrifice
+2028-01-02,3Sq5A,rnbqkb1r/ppp4p/6p1/4p2Q/2p1R3/8/PPPP1PPP/RNB3K1 w kq - 0 9,1673,advantage fork opening short
+2028-01-03,NoIQt,rn1qkb1r/1b3pp1/p3B3/1p2P3/3N2Q1/2P5/P1P3pP/R1B1K2R w KQkq - 0 16,1731,attackingF2F7 attraction master mate mateIn2 middlegame sacrifice short
+2028-01-04,hjtHZ,r2q2k1/1p4p1/p1bp2Bp/3rp1bP/2p1Q3/2P2R2/PP3PP1/1K3R2 w - - 3 26,1726,advantage fork middlegame short
+2028-01-05,N1v5Z,2q5/p1p3Qp/2k2n2/2Bp2n1/3P4/2P1P2P/P3r1PK/R4R2 b - - 0 30,1487,mate mateIn2 middlegame pin short
+2028-01-06,B94v0,r1bq3r/pp3k1p/4pn1b/2p1n3/2B5/2P5/PP1P2PP/RNBQ1RK1 w - - 0 12,1525,advantage opening pin short
+2028-01-07,URgWY,3n4/p3kp2/1p1p4/3QpB1q/4P3/2P3r1/P1P2P2/3R1KNr w - - 0 34,1312,mate mateIn2 middlegame short
+2028-01-08,fth9B,R2Q4/5qpk/5p1p/1P2p1b1/8/P6P/2r1N1P1/7K w - - 5 37,1712,advantage clearance deflection endgame fork long
+2028-01-09,P2Akz,5rk1/5ppp/1nN1p3/1PR1N3/1p2n3/8/r4PPP/2R2K2 w - - 6 29,1564,backRankMate deflection mate mateIn5 middlegame sacrifice veryLong
+2028-01-10,axlIO,1r6/3k4/2Rbp3/1p1p3p/3PpP2/r1B3P1/5K1P/2R5 w - - 0 33,1435,advantage attraction endgame fork long sacrifice
+2028-01-11,zxntd,5r1k/p5pp/8/1Pp2N2/P3q3/6P1/7P/B4RK1 w - - 4 35,1466,advantage endgame fork short
+2028-01-12,zL1BK,8/R3Qpp1/3p2kp/4p3/1P2P3/6PK/1r1r3P/8 b - - 5 44,1365,endgame long mate mateIn3 queenRookEndgame
+2028-01-13,XJcHx,r1bq1b1r/ppp4k/7p/4p2N/3n4/5Q2/PPPP1PPP/R1B2RK1 w - - 3 14,1498,epauletteMate mate mateIn2 opening short
+2028-01-14,RSZ9i,r2q1r2/pppkbQ2/3p4/3Np2p/4P3/3P4/PP1K1PPP/n1B4R w - - 1 16,1370,crushing fork middlegame veryLong
+2028-01-15,wgThP,5rk1/6pp/ppq1b3/4P3/2P5/Q7/PP4PP/2K2B1R b - - 0 25,1496,advantage attraction endgame fork long
+2028-01-16,vrfwG,r2qk1nr/p3bpp1/2p1p1bp/nN2P3/Q1BP4/5N2/PP1B1PPP/R4RK1 b kq - 0 13,1740,advantage long middlegame
+2028-01-17,DBgZ5,4Q2r/7k/p3p2p/1p1rbpp1/4N3/3qB2P/5PP1/5RK1 w - - 4 34,1515,mate mateIn2 middlegame short
+2028-01-18,CoVbN,4r1k1/p7/5r2/7p/2PR2pN/3P2KP/1P4P1/8 b - - 0 33,1585,crushing endgame short
+2028-01-19,diUQf,r1b2rk1/pppn3p/5qpB/3Pbp2/2P1P3/2N5/PPB3PP/R2Q1RK1 b - - 2 14,1893,advantage opening short
+2028-01-20,5Wtzf,8/4k3/2K5/3P4/8/1N6/p1n5/8 b - - 6 52,1631,advancedPawn crushing deflection endgame knightEndgame promotion short
+2028-01-21,2FCbI,6k1/pQ3pbp/6p1/5p2/2B2P2/2P4P/P2q2P1/7K b - - 0 27,1777,crushing endgame fork long
+2028-01-22,AEQfg,3r2k1/1bp2pp1/p4q1p/5N2/5n1P/p1nQ2P1/2B2P2/4R1K1 w - - 2 31,1791,clearance kingsideAttack long mate mateIn3 middlegame sacrifice
+2028-01-23,FxR8O,5r2/1p4kp/pq2B3/3P3Q/2P5/6P1/P4b1P/7K w - - 0 34,1324,endgame long mate mateIn3
+2028-01-24,NpA8p,r1bqk2r/pp2nppp/2n5/1BbN2B1/4Q3/8/PPP2PPP/R3K1NR b KQkq - 6 10,1768,advantage opening short
+2028-01-25,i1kWe,8/8/p3k3/1p6/2p3PP/2P2P2/P7/6K1 b - - 0 42,1592,advancedPawn crushing endgame long pawnEndgame
+2028-01-26,pAZc9,6r1/5bpk/p6p/1p2qPp1/4N3/3Bp3/PP4QP/7K w - - 0 43,1682,endgame long mate mateIn3 sacrifice
+2028-01-27,pteqk,6k1/5ppp/4pb2/p7/1rp1N3/3B1P2/K1R3PP/8 b - - 0 35,1551,endgame mate mateIn2 operaMate short
+2028-01-28,sHu4i,6k1/2p1r2p/3pP3/Q2P4/2P5/Pq4PK/7P/8 w - - 0 46,1779,crushing deflection endgame veryLong
+2028-01-29,5XnM5,r6r/ppp5/5qpk/4Nb2/PP6/2Q5/4B1PP/R6K w - - 2 24,1384,crushing discoveredAttack fork master middlegame short
+2028-01-30,HOqIG,8/3B4/2Pk4/8/5p2/R3pK2/1r3P2/8 b - - 1 56,1606,advancedPawn advantage endgame veryLong
+2028-01-31,n90yU,6k1/1p4p1/p4p1p/3p1Q2/1P1Pr3/P1q4P/6P1/5R1K w - - 0 30,1448,crushing endgame fork short
+2028-02-01,HVlFj,6rk/pp3p1n/2p2br1/3p1N1Q/4qP2/5R2/PP4PP/6RK w - - 10 30,1467,attraction exposedKing kingsideAttack mate mateIn4 middlegame sacrifice veryLong
+2028-02-02,0eEpL,3r4/4N1pp/p5bk/4R3/8/1P5P/P7/3rR1K1 w - - 16 35,1834,advantage deflection endgame short
+2028-02-03,G56bk,5rk1/1p3pp1/p6R/8/1P6/P2r4/1B1Q1KP1/1q6 w - - 0 36,1481,attraction endgame long mate mateIn3 pin sacrifice
+2028-02-04,UnsGy,2rr2k1/p4p1p/1P2p1p1/4P3/b3B3/P4N2/1P3PPP/2R2K2 w - - 1 26,1747,advancedPawn crushing endgame short
+2028-02-05,bMgl1,r2qr3/5kp1/p1pBb2p/2P2p1n/2B5/P1P2P2/Q4KPP/R6R b - - 7 18,1722,advantage long middlegame
+2028-02-06,1ZjYe,R3Q3/5ppk/6b1/8/3Pp1qp/4P1N1/P4PKP/2r2N2 b - - 3 29,1849,attraction long mate mateIn3 middlegame pin sacrifice
+2028-02-07,Gn9s7,r4rk1/pbp2p1p/1p2pbp1/3q4/3P4/2PB4/PPQN1PPP/R4RK1 w - - 2 14,1312,advantage middlegame short skewer
+2028-02-08,X4MVf,r5k1/1pp1qpp1/3p3p/pB2n3/P3r1b1/2PQPN2/1P4PP/4RRK1 w - - 4 17,1715,advantage hangingPiece long middlegame
+2028-02-09,bTUPc,8/4prkp/2P1Q1p1/p7/P7/7P/5PPK/1q6 w - - 2 33,1419,advancedPawn advantage endgame long promotion
+2028-02-10,0FfVr,2b3qk/r3n1pp/pb2rp2/1p2p3/4P1Q1/P1R4P/BB3PP1/2R3K1 w - - 2 30,1811,crushing middlegame pin short
+2028-02-11,agZdT,3r4/4r1pp/5k2/p7/1p2R3/3p4/PP4PP/3R2K1 w - - 3 34,1366,crushing deflection endgame rookEndgame short
+2028-02-12,PvrlH,6n1/4p1k1/1Q1pP1p1/2P1q1P1/5p2/5P2/6K1/2R5 b - - 0 39,1725,crushing endgame short
+2028-02-13,R6kzP,4R3/5ppk/4rq1p/8/Q7/P4B1P/1P3PPK/5b2 b - - 0 37,1767,crushing endgame intermezzo short
+2028-02-14,QE4o7,1k1r4/p3bp2/Pp2p2r/1P1qP3/3n2p1/6P1/2QN3P/2R1R1K1 w - - 0 28,1803,fork long mate mateIn3 middlegame sacrifice
+2028-02-15,ebsTW,5r2/R4pkp/6p1/3QN3/5q2/p6P/6P1/6K1 b - - 5 44,1420,crushing endgame fork short
+2028-02-16,D2WSG,6k1/1b5r/p1pbNQ2/1p3R2/4P3/1P1P2P1/P5KP/4q3 b - - 4 33,1720,attraction long mate mateIn3 middlegame sacrifice
+2028-02-17,Dzmvl,6nr/4k2p/pp2b3/2p3P1/6q1/1P3r2/P6Q/2BRR2K w - - 4 26,1559,mate mateIn2 middlegame short
+2028-02-18,ImDLm,2r1r1k1/pb3ppp/2nQ4/1q6/3P4/1NP5/PP3PPP/R1B2RK1 b - - 3 16,1803,attraction backRankMate mate mateIn4 middlegame sacrifice veryLong
+2028-02-19,wIF9O,r4rk1/p1n3p1/1p1p2qp/1PpPp3/2P1Pp2/P1Q2N1b/4BPP1/R3R1K1 w - - 0 20,1717,advantage discoveredAttack middlegame short
+2028-02-20,4RmDW,8/8/P3N3/1n3kp1/7p/1P6/6K1/8 w - - 1 49,1360,advancedPawn crushing endgame knightEndgame long promotion sacrifice
+2028-02-21,9dIzK,r2qkbnr/pQ3ppp/2p1b3/8/3p4/6P1/PP1KPPBP/nNB3NR w kq - 0 11,1373,advantage long opening
+2028-02-22,F4v8g,r2qr1k1/1p3pbp/p1pp2p1/3N4/2P2P2/P6P/1P1Q1PP1/R3R1K1 w - - 0 20,1371,crushing fork long middlegame
+2028-02-23,CCntT,1br2k1r/pb3pp1/1q2p2p/1B1pP3/PP4n1/1Q3N2/1B3PPP/R3R1K1 b - - 0 21,1706,crushing long middlegame
+2028-02-24,1I0eY,2B4k/Kpb3pp/5p2/5Q2/1qP1P3/8/5PPP/8 b - - 5 40,1661,endgame mate mateIn2 short
+2028-02-25,X4CGl,2k4r/3qnp2/P2p1Qp1/3Pp3/2p1P3/2P4r/1PBN2P1/R4RK1 b - - 0 21,1778,mate mateIn2 middlegame short
+2028-02-26,D92DD,2r5/p2r3p/6k1/4R3/7P/8/PP1p1R2/1K6 w - - 0 39,1419,endgame mate mateIn2 rookEndgame short
+2028-02-27,FOpNR,1k6/ppq5/2n1B2p/1Q6/3N4/4P3/1P3PP1/2K5 b - - 1 25,1631,advantage discoveredAttack discoveredCheck endgame pin short
+2028-02-28,llgRF,1r2n3/1p3kp1/2P4p/7b/PR6/1P5P/5PPK/8 w - - 1 34,1405,advancedPawn crushing endgame short
+2028-02-29,DryjM,2r4k/6Rp/p7/1p3p1N/8/r7/2p4P/6RK w - - 0 33,1751,arabianMate endgame long mate mateIn3
+2028-03-01,sUD6n,rn1q1rk1/pp4b1/3p3p/3P1bp1/4N3/7P/PPQ2P1N/R1B1KB1R b KQ - 0 15,1799,advantage opening pin short
+2028-03-02,4RuS4,8/4k1p1/2p2b2/3pn3/6QP/1P6/P5K1/4r3 w - - 3 39,1301,advantage endgame fork master short
+2028-03-03,JoBzh,4k3/3qr3/pp1p1p1B/5P1P/PP1p4/8/2PK4/6R1 w - - 2 32,1482,endgame mate mateIn2 operaMate short
+2028-03-04,8zfH0,1B6/3b3p/K7/1rk5/8/1B6/PPP3PP/4RR2 b - - 2 35,1511,endgame mate mateIn2 pillsburysMate short
+2028-03-05,hsRS9,6k1/ppp2ppp/6q1/3P3n/2P1B3/2QP2rP/P2B1R1K/8 b - - 0 27,1443,attraction mate mateIn2 middlegame sacrifice short
+2028-03-06,76XLq,r4rk1/p2b1p2/1ppb1Ppp/8/2Bp3q/3Q3P/P5P1/2R2RK1 w - - 0 29,1416,kingsideAttack mate mateIn2 middlegame pin short
+2028-03-07,FB7rX,2rq1rk1/pp2b1pp/5n2/1N6/3p1N2/PP6/3Q1PPP/R4RK1 b - - 1 21,1383,advantage discoveredAttack middlegame short
+2028-03-08,B6k4l,4r1k1/pp1r1p1p/3q4/2p2Q2/7b/1P1P3P/P1P2PP1/4R1K1 w - - 0 25,1394,crushing endgame fork hangingPiece long
+2028-03-09,qFer6,8/8/3R4/8/2p1k2P/2P5/4p2r/4K3 b - - 1 56,1597,crushing defensiveMove endgame rookEndgame short
+2028-03-10,GYx3B,3r2k1/1p3ppp/p3pn2/8/2P5/1P1qQNPP/P3RP1K/8 w - - 1 31,1707,crushing endgame short
+2028-03-11,ENIEi,4rk2/1pR2ppp/p2p4/3N4/8/1q4P1/6B1/4R1K1 w - - 2 30,1800,attraction endgame mate mateIn4 veryLong
+2028-03-12,jC9EF,rnbq1rk1/1pp2ppp/p2b1n2/4N1B1/2BPN3/8/PPP2PPP/R2QK2R b KQ - 0 8,1607,advantage discoveredAttack long opening
+2028-03-13,grgpQ,4r1k1/ppqQ2bp/2p3p1/2P2p2/5P2/7P/PP4P1/R2R2K1 b - - 2 26,1340,advantage deflection endgame short
+2028-03-14,gqOoX,r1b2rk1/p3np1p/4p1p1/q2p4/1n1P4/1N2P1PP/PRP1NPB1/3QK2R b K - 4 16,1762,crushing discoveredCheck doubleCheck long middlegame
+2028-03-15,nhEgo,5R2/7p/2p1N1pk/1pK5/7r/8/PP3p2/8 b - - 9 42,1859,crushing endgame long
+2028-03-16,ZKoCC,4r3/p3qpk1/1pN3pp/3p4/4n3/4P2P/P4QP1/5R1K w - - 5 28,1603,crushing endgame short
+2028-03-17,Unu6I,3r4/p4ppp/5k2/8/1Pb5/P2r1B2/5PPP/2RRK3 b - - 10 27,1596,advantage attraction discoveredAttack endgame long pin
+2028-03-18,3O2Qw,r4rk1/pb4n1/2p1pqQ1/1p6/3P4/3B4/PPP2PP1/2K4R w - - 2 22,1490,attraction kingsideAttack mate mateIn2 middlegame sacrifice short
+2028-03-19,hc4eB,2k5/2pn2pQ/p2r4/8/2P1p3/P7/3PnbPP/1R5K b - - 0 26,1414,advantage endgame fork long sacrifice
+2028-03-20,w15H7,2r3k1/p4pp1/1b2pBB1/3pP1Q1/7P/8/5PPK/3q1r2 w - - 2 29,1606,attraction discoveredAttack long mate mateIn3 middlegame pin
+2028-03-21,sZgOL,3r2k1/5pp1/p4b1p/1pQ4P/6P1/2P5/q1P1KP2/3R3R b - - 3 23,1439,crushing deflection endgame long
+2028-03-22,K1CQx,6b1/5kB1/p1K4P/Pp1p4/2pPp3/2P1P3/8/8 b - - 12 51,1647,bishopEndgame crushing endgame short
+2028-03-23,sA0TR,2kq3r/pp3p2/1np1p3/2b1P3/P7/1BN5/1P4PP/R2Q1R1K b - - 2 20,1635,attraction kingsideAttack mate mateIn2 middlegame sacrifice short
+2028-03-24,5mUAi,r3r1k1/p2q1ppp/1pn5/2p4Q/3p1BbP/3P2P1/PPP1RPB1/R5K1 w - - 2 18,1831,crushing long middlegame
+2028-03-25,N7KRo,8/2R3p1/pk3p2/4p2p/6rP/P1R3NK/1P2r2P/8 b - - 8 32,1892,attraction deflection endgame mate mateIn2 sacrifice short
+2028-03-26,iVxRS,2k5/pp2Qppp/2pr4/2b1R2q/2P5/5N1P/PP3PP1/6K1 b - - 4 24,1658,crushing discoveredAttack endgame pin short
+2028-03-27,qFbow,r1b2k2/p2p3p/2p2p2/2p1B3/4P3/1BP1K3/Pq5P/6R1 w - - 0 24,1694,endgame mate mateIn2 pillsburysMate short
+2028-03-28,ST9rk,6k1/8/8/p5rp/P4K2/2r2RP1/8/R7 b - - 12 35,1527,crushing deflection endgame rookEndgame short
+2028-03-29,3DOXg,7k/2p1r1p1/p6p/8/P7/1P5P/2Qq1PP1/2R3K1 b - - 2 30,1397,advantage deflection endgame short
+2028-03-30,7b33z,r4rk1/pbp2p2/1p2p2q/8/3Q4/P2B2P1/1PP2KP1/R6R b - - 2 28,1313,crushing fork long middlegame
+2028-03-31,YFNJC,3r2k1/1p4pp/4p3/4r3/8/P1Pp4/1P1R1KPP/4R3 b - - 1 29,1616,crushing deflection endgame rookEndgame short
+2028-04-01,AjAnq,r2q4/pb1pn3/1pn1pBk1/2p1P2r/3P4/8/PPP2P1P/R2Q1RK1 w - - 0 18,1711,crushing deflection middlegame short
+2028-04-02,kcymN,4k3/6P1/5K2/8/5P2/r1p5/p7/R7 b - - 0 46,1392,crushing endgame rookEndgame short
+2028-04-03,GwxRm,6k1/R4rpp/1p3n2/8/3P4/4P1P1/4BPKP/4q3 w - - 0 33,1791,backRankMate deflection endgame mate mateIn4 veryLong
+2028-04-04,3kvBZ,6rk/1pp3rp/p4Q1p/P2np3/1P2q3/2P2RRP/6P1/6K1 w - - 8 28,1343,clearance kingsideAttack long mate mateIn3 middlegame sacrifice
+2028-04-05,ion4y,1r3rk1/2p1R2p/1b1p2p1/5q2/5Qn1/P1B5/1PP2PPP/5RK1 w - - 0 23,1767,crushing discoveredAttack discoveredCheck kingsideAttack long middlegame
+2028-04-06,pIGC9,4r1k1/5R2/b3p1p1/p2p4/Pp1N4/3P4/1r4PP/1B3RK1 b - - 1 36,1419,advantage deflection master middlegame short
+2028-04-07,Ed0vi,3kr3/ppp5/3b4/1PP2Q1p/P7/8/3R1PPP/q5NK b - - 0 31,1429,attraction endgame mate mateIn2 sacrifice short
+2028-04-08,zeM1v,8/p1b3R1/2b1k3/8/3K4/2P5/P5P1/8 b - - 12 42,1351,crushing endgame fork long
+2028-04-09,LfLIF,rn3rk1/pp3Np1/1qp3Q1/2b2b2/2P5/6P1/PP3nK1/R1B2R2 w - - 0 21,1701,advantage kingsideAttack long master middlegame pin
+2028-04-10,13A8M,r7/5p2/R1b1pp1p/2k5/8/3B1P2/2P2K1P/8 w - - 1 34,1391,advantage attraction endgame master sacrifice short
+2028-04-11,GWTeU,8/pp3p2/2p1k2B/3r4/6P1/1P3R1P/1Pb1K3/8 b - - 0 27,1403,crushing endgame short skewer
+2028-04-12,u6tFh,r3r2k/p1q1bR1p/2p1Q1bB/2pp4/N3n3/1PP4P/P5P1/3R2K1 w - - 5 27,1704,discoveredAttack discoveredCheck kingsideAttack long mate mateIn3 middlegame
+2028-04-13,Xp1JV,k2r4/pp2R3/6p1/qn6/8/1PN3Q1/1KP3PP/3R4 b - - 2 32,1513,deflection fork long mate mateIn3 middlegame
+2028-04-14,m5SQn,r4q2/pp3Ppk/2p1n2p/2Pp2p1/4n1Pb/1P3R1P/P1Q3KB/5R2 w - - 1 33,1654,advantage middlegame short
+2028-04-15,7pqQZ,r2qk2r/pp1nb1p1/2p1pn2/7p/3P3P/3Q1NN1/PPP2PP1/R1B3K1 w kq - 0 13,1600,exposedKing mate mateIn4 middlegame veryLong
+2028-04-16,O652i,r1br4/1p4R1/1p1Np2k/6bp/7p/3n4/PPP5/1K4R1 w - - 0 24,1856,blindSwineMate fork long mate mateIn3 middlegame
+2028-04-17,SOB8a,6k1/p5pp/4p3/2p5/1pP1b3/1Pq4P/P2R3K/4Q3 w - - 4 38,1689,crushing endgame short
+2028-04-18,BGyg2,6rk/1pp5/3p1r2/p2P3q/4N3/P7/1P4Q1/4R1K1 w - - 0 31,1499,attraction crushing endgame exposedKing fork intermezzo long
+2028-04-19,ZW2aq,8/4r1kp/2p2pp1/P2b4/1q1Q4/5PP1/7P/R2R2K1 b - - 4 33,1452,crushing endgame long
+2028-04-20,1m4wD,3r3k/pp4pp/6r1/2p5/2Bn3Q/7P/PP3PP1/R5K1 b - - 5 22,1336,crushing endgame pin short
+2028-04-21,gbI1m,8/4RR1p/p5rk/3p4/p3p1B1/P5KP/1q6/8 w - - 0 40,1715,endgame exposedKing long mate mateIn3 operaMate
+2028-04-22,kseCT,8/8/p7/2P1k3/4P3/3K4/1p6/8 w - - 0 66,1355,crushing endgame long pawnEndgame
+2028-04-23,I7bgM,5r1k/1pQ3pp/p5r1/3P4/4Pp1q/P4Pn1/1B3RPP/3R2K1 b - - 2 26,1841,attraction kingsideAttack long mate mateIn3 middlegame sacrifice
+2028-04-24,UziOi,3rkq2/3b1p2/1NPQpp2/8/4r3/2P3P1/P1P2P1P/5K2 w - - 3 38,1385,advancedPawn endgame mate mateIn2 short
+2028-04-25,t9MLj,4b3/8/3kp3/1p1p4/1P3P2/2KP4/r2N4/1R6 b - - 8 42,1603,advantage deflection endgame master short
+2028-04-26,P9nPb,r4rk1/2pn1p2/p2P1PbR/2b5/1p6/1B4P1/PP2pPP1/1NKR4 w - - 0 24,1843,kingsideAttack long mate mateIn3 middlegame pin
+2028-04-27,O6vbn,2kr4/ppp4p/4prp1/P1R5/2p1P3/P1N2n2/4BP1P/R4K2 b - - 1 21,1809,advantage fork long master masterVsMaster middlegame
+2028-04-28,15xNM,6k1/p1p2pp1/2p3rp/8/3PbB1P/1PP5/P4P1P/R4K2 b - - 4 27,1406,advantage endgame long skewer
+2028-04-29,vd6A3,5rk1/p4ppp/1p1N4/n2p1N2/Q2P1nq1/8/PP3PPP/4R1K1 w - - 0 23,1713,deflection fork mate mateIn4 middlegame sacrifice veryLong
+2028-04-30,7ZAYg,r4rk1/1p1qnppp/p2b1n2/3P4/4BP2/7Q/PP1B2P1/2R1R2K w - - 3 21,1380,advantage deflection kingsideAttack middlegame short
+2028-05-01,Q7BSo,3r1r1k/6pp/8/7B/8/PQ6/3qp1PP/R3R2K b - - 3 31,1812,advancedPawn long mate mateIn3 middlegame promotion sacrifice
+2028-05-02,1bkFr,2r3k1/5ppp/p7/1pbPpPP1/8/qP1Q3P/P2PB3/1KR5 b - - 4 27,1686,attraction discoveredCheck doubleCheck endgame long mate mateIn3 operaMate queensideAttack sacrifice
+2028-05-03,Fdny3,8/5p1k/1P4pp/3b4/5Q2/1q5P/6P1/6BK b - - 0 36,1332,endgame mate mateIn2 pin short
+2028-05-04,q6v32,4r1k1/ppp3pp/2np4/2b3Q1/2P3nq/2NP3N/PP3rB1/R1B3RK b - - 8 22,1584,kingsideAttack mate mateIn2 middlegame sacrifice short
+2028-05-05,2FLxi,4r1r1/pkp2R2/1p1p2p1/6N1/PP1P1Pq1/8/2QN1K2/R7 b - - 2 28,1443,mate mateIn2 middlegame short triangleMate
+2028-05-06,r9mSV,5rk1/5p2/p3pPp1/2b1P3/q2r4/4Q2R/6PP/6K1 w - - 3 34,1358,attraction endgame long mate mateIn3 sacrifice
+2028-05-07,Jghbd,r1b1kbnr/ppppqppp/8/4n1B1/2P5/5N2/PP2PPPP/RN1QKB1R b KQkq - 1 5,1558,advantage opening pin short
+2028-05-08,VMuPm,r3k1nr/pp3ppp/2n1p3/2QpP3/6q1/4BN2/P4PPP/RN2K2R b KQkq - 3 13,1417,advantage fork opening short
+2028-05-09,bySmn,2k1rr2/p4qpp/2pQp3/2Np4/6n1/4R3/PPP2PPP/R5K1 b - - 10 19,1377,fork long mate mateIn3 middlegame sacrifice
+2028-05-10,0Go8M,3r2k1/2pN1ppp/1pP5/3n4/8/4P3/5PPP/R4K2 w - - 4 30,1606,advantage discoveredAttack endgame long
+2028-05-11,p49lB,r4rk1/bp3ppp/p1n5/5bN1/3p1q2/3B1N2/PPP2PPP/R2QR1K1 w - - 8 16,1818,advantage middlegame short
+2028-05-12,RZpdG,r4r2/1b2kpQR/p3pqn1/1p1P4/4P3/P1N5/1P3PP1/1K6 w - - 1 31,1365,crushing deflection middlegame short
+2028-05-13,lyzWT,r1bqk2r/pp2b1pp/4p3/2p1Pp2/2Pn4/3QB3/PP2NPPP/R3KB1R b KQkq - 3 11,1661,crushing discoveredAttack opening short
+2028-05-14,oTpaX,5r2/1p4kp/p1p2qp1/3np3/6Q1/P3P1NP/1P3PP1/3R2K1 w - - 2 28,1432,crushing endgame pin short
+2028-05-15,qjEn3,6k1/pQ3pp1/2p4p/4n3/3r4/2q3P1/P5BP/5R1K w - - 2 28,1531,advantage endgame fork short
+2028-05-16,3ZEeu,6rr/p3k3/4P3/4p2p/4Nn1q/3P1KP1/P1P2P2/R4R1Q b - - 8 27,1652,mate mateIn2 middlegame short
+2028-05-17,tGEiV,2krqr2/1pp3p1/p3p3/2P1p3/3P2p1/4P3/PBQ1K1P1/R4R2 b - - 3 21,1600,crushing deflection middlegame short
+2028-05-18,5Atz4,5r1k/5pp1/3p1nNp/p2P4/N7/1P2R1PP/1PPQ3K/5q2 b - - 0 33,1648,clearance crushing middlegame pin veryLong
+2028-05-19,ofyTI,3qr1k1/pp3p1p/3r2pQ/3p3P/1P1N4/P3PP2/7P/R4RK1 b - - 0 26,1802,advantage middlegame quietMove short trappedPiece
+2028-05-20,GGzjj,6k1/5pp1/p3b2p/1p6/4Q3/q2B3P/6P1/7K w - - 0 32,1563,advantage clearance deflection endgame long
+2028-05-21,26jgX,3qrk2/p1r2ppp/1p1p1b2/3Pn3/1P2P1N1/P5QP/1B3PP1/R3R1K1 b - - 8 26,1701,advantage middlegame short
+2028-05-22,SDgej,r1b2rk1/p5p1/1p1p1q2/2pPp1p1/2P5/1N1QP3/PPB3PP/R5K1 w - - 0 20,1675,crushing middlegame pin short
+2028-05-23,fcMe7,7Q/4q3/1kp2n2/p2p4/P2P4/2PB4/3K4/8 w - - 15 61,1407,crushing endgame fork long
+2028-05-24,SdCWE,8/Q6p/2p3p1/3bPp1k/3P4/4q2P/6B1/R6K b - - 0 41,1413,endgame master mate mateIn2 pin short
+2028-05-25,2pUwk,1r4r1/1k2bp2/4p2p/1qP1P3/3P4/4pN1P/2Q3P1/5RK1 w - - 2 27,1341,advantage middlegame pin short
+2028-05-26,2hWIS,rn2kb1r/ppp3pp/6b1/4p1B1/3qp1Q1/8/PPP2PPP/RN2K2R w KQkq - 0 10,1654,mate mateIn2 opening short
+2028-05-27,2Shve,8/8/7p/8/P2pp3/2k3P1/4KP1P/8 b - - 0 39,1844,crushing endgame pawnEndgame short
+2028-05-28,5L9ae,1r6/p5p1/1b3r1k/5q1p/2QP3R/PP3pP1/5P1P/6RK w - - 1 31,1589,advantage fork long middlegame
+2028-05-29,1UZB1,5R1r/1p2p2k/4N1p1/r2P3p/7b/7P/pPPK3P/5R2 w - - 2 33,1336,anastasiaMate deflection endgame mate mateIn2 short
+2028-05-30,wRwm0,8/2k3p1/1p2P1p1/2p5/p1K2PP1/P1P1R2P/1P6/3r4 b - - 0 37,1807,endgame mate mateIn2 rookEndgame short
+2028-05-31,JGiRu,8/pp4Q1/2p3pp/2P5/3P2Pk/4q2P/7K/8 w - - 1 53,1600,endgame mate mateIn2 queenEndgame short
+2028-06-01,EY80m,2r2rk1/p4ppp/1n3n2/qN2p3/2P5/4P3/1BQP1PPP/R4RK1 b - - 6 16,1732,advantage middlegame short
+2028-06-02,drtRz,8/pppRb1pp/5k2/6N1/4p1PP/2P5/PP3r2/2K5 w - - 5 30,1544,advantage endgame exposedKing fork long
+2028-06-03,RK1Wu,4r1k1/1r3p2/5p1p/2qQpP2/4P3/R7/K1P3PP/3RN3 b - - 2 28,1370,attraction exposedKing long mate mateIn3 middlegame sacrifice
+2028-06-04,R5nKm,k1r4q/bpQ5/6p1/3p4/R7/8/6PP/R6K b - - 5 32,1379,crushing endgame short
+2028-06-05,hG3q9,8/1p3pk1/p4n2/8/P1pRB1q1/2N5/1P3P2/5R1K b - - 17 37,1606,endgame exposedKing fork mate mateIn4 veryLong
+2028-06-06,NxyYi,r1b2r2/p2pR3/1p3np1/6k1/3P4/3P2P1/PP3P2/6KR w - - 0 29,1765,endgame long mate mateIn3
+2028-06-07,SvA6c,5r1k/6pp/1Q6/1Pp2q2/2b1P3/8/P5PP/R2R2K1 b - - 0 27,1771,backRankMate endgame mate mateIn5 veryLong
+2028-06-08,GIHTo,Q1b1k2r/2q2p1p/p4p2/1pbN1P2/B2n4/P2P4/1P4PP/R1B2RK1 b k - 2 20,1716,discoveredCheck doubleCheck kingsideAttack mate mateIn2 middlegame short
+2028-06-09,hSvFY,2r1k2r/pp1bnppp/4p3/3pP3/1q1P1P2/8/4BKPP/RNBQ1R2 b k - 3 15,1501,advantage deflection fork long middlegame
+2028-06-10,umO9k,5k2/5pp1/4p2p/4P3/2KP3P/1p4P1/1P2Q3/1q6 b - - 13 46,1460,advancedPawn crushing endgame queenEndgame short
+2028-06-11,u44oe,6k1/1Q3pp1/p3p2p/1p6/8/3rPKP1/1q3P1P/7R w - - 0 37,1449,crushing endgame fork long
+2028-06-12,kO3Il,r2q1r2/1b2npkp/p2pp1p1/8/1p2n2P/3B1N2/PPPQNPP1/1K1RR3 w - - 0 16,1465,advantage clearance fork long middlegame
+2028-06-13,ZHXwQ,5rk1/2R1Qppp/8/1q5P/3p2BK/8/8/8 w - - 0 51,1740,backRankMate deflection endgame mate mateIn5 sacrifice veryLong
+2028-06-14,gn3nn,r7/1p6/k1n5/2Q5/p2P4/N1P4P/KP2q1P1/8 w - - 0 39,1732,crushing endgame quietMove short
+2028-06-15,m09Er,r4Nk1/pp3ppp/3p4/8/3Q4/1Pn5/q1P2PPP/2KR3R b - - 0 20,1521,crushing fork interference middlegame short
+2028-06-16,SwGyV,8/8/6P1/1pp5/2Q5/2k5/3pK3/8 b - - 0 57,1446,advancedPawn crushing endgame hangingPiece long promotion
+2028-06-17,NnJlX,r6r/p3p1k1/bq2p2p/2pp2p1/6P1/1PN2P1R/P1PQ2K1/7R w - - 0 23,1308,capturingDefender crushing middlegame sacrifice short
+2028-06-18,9fiai,r1bq1nk1/5rp1/4p2p/ppPpP3/2pP1PQN/P1P1n3/2B3RP/6RK w - - 0 28,1636,kingsideAttack long mate mateIn3 middlegame pillsburysMate sacrifice
+2028-06-19,YhNH8,6k1/5p1p/4pKpP/3pP3/p2r4/n7/7R/8 w - - 0 44,1825,endgame mate mateIn5 quietMove veryLong
+2028-06-20,4Yx4Z,rn4r1/p3k3/2p1p2p/1N6/2p1Kp2/5N1q/1P1QB3/R2R4 b - - 0 27,1652,crushing long middlegame skewer
+2028-06-21,MG4XM,5Q2/6nk/p4R1p/3p3P/1PpP1KP1/4P3/8/3q4 b - - 4 60,1767,crushing endgame long sacrifice skewer
+2028-06-22,j4GUP,6Q1/7p/6pk/p7/PpB1p1Pq/4Nn2/1P3P2/5K2 b - - 4 43,1474,endgame master mate mateIn2 short
+2028-06-23,NM3kx,6k1/2P2ppp/8/p1Q5/3b4/5BPP/Pq3P1K/8 b - - 0 31,1348,endgame fork mate mateIn2 short
+2028-06-24,8lZap,2rq1k1r/4b1p1/p3pnQ1/1p1p4/3P4/5N1P/PPP2P2/R3R1K1 w - - 2 20,1847,long mate mateIn3 middlegame
+2028-06-25,Ux9r1,5rk1/1np2p2/p4BpP/3r4/1p3R2/1P1pK3/P1P3qP/R2Q4 w - - 0 26,1414,advancedPawn attraction kingsideAttack mate mateIn5 middlegame veryLong
+2028-06-26,D8nsq,3r4/pp4k1/4pnp1/1bQ1p3/4P1B1/2N5/PPP5/1K1N1q2 w - - 3 31,1302,crushing fork middlegame short
+2028-06-27,PQmOz,8/3R2bp/7k/6p1/6PP/4P3/1r3PK1/8 w - - 0 42,1835,crushing endgame short
+2028-06-28,kZ3my,r5rk/1R4R1/3b4/3p1bN1/8/8/5P1P/7K w - - 3 42,1630,mate mateIn2 middlegame sacrifice short
+2028-06-29,cgjro,4r2k/1p4pp/p4q2/3P4/3Q1p2/2P2P1P/P4P2/1R4K1 b - - 1 28,1489,crushing endgame fork short
+2028-06-30,J7ZvH,1k2r1b1/1p6/p1p1Pp1p/3p1B2/8/2P4P/PP2R3/1K6 w - - 0 35,1702,advancedPawn advantage endgame long
+2028-07-01,NPRRa,8/1R6/2P5/7p/2K2kp1/4r3/8/8 w - - 3 42,1870,advancedPawn crushing endgame rookEndgame short
+2028-07-02,GBHvC,7k/2p3b1/3p3r/p1p5/P3Q1q1/R4pP1/1P3P2/4R1K1 b - - 0 37,1552,attraction endgame long mate mateIn3 sacrifice
+2028-07-03,9nRLI,1r4k1/p2n1ppp/5pb1/3P4/2B3P1/Q1p2N1P/P4q2/K1R4R b - - 0 26,1685,advancedPawn mate mateIn2 middlegame short
+2028-07-04,HwYco,rbbqk2r/1p3ppp/p2Npn2/2B5/8/3B4/PPP2PPP/R2QK2R b KQkq - 1 12,1868,advantage defensiveMove long opening
+2028-07-05,rgJto,r3r1k1/ppp2p1p/6pB/2p1q3/6Q1/2PP1P2/P1P2K1P/R5R1 b - - 3 18,1852,advantage fork middlegame short
+2028-07-06,nBOHb,r4rk1/p4ppp/N3p3/8/P2Pn3/1Q2P3/1P1B1PqP/R3KR2 b Q - 5 20,1608,advantage attraction fork long middlegame
+2028-07-07,5oUwm,r5kb/2qn3p/2p2ppB/1p3B2/p2P4/PbP2N2/2Q1RPPP/6K1 w - - 1 28,1816,bodenMate mate mateIn2 middlegame sacrifice short
+2028-07-08,uiu8u,3r3k/6R1/p4p1B/1pq1p2P/3nb3/5P2/PPP3Q1/5K2 w - - 0 28,1476,clearance mate mateIn2 middlegame sacrifice short
+2028-07-09,FJHRB,8/4Qp1k/4N2p/1PK1P1pP/r5P1/8/2R5/q7 b - - 4 56,1811,crushing endgame master masterVsMaster short skewer superGM
+2028-07-10,ABJH4,rnbqk2r/p1pp1p2/1p2p3/6B1/2PPn3/8/PP1QPPPP/R3KB1R w KQkq - 1 10,1882,advantage intermezzo long opening
+2028-07-11,ukiNw,r3r2k/ppp3p1/8/3Qq3/P5Pp/1P6/8/2R2RK1 w - - 0 33,1822,crushing endgame intermezzo long
+2028-07-12,F2nFB,8/6kp/1p3qp1/1PpBQ2P/2Pp1P2/r2P4/8/5nK1 w - - 2 43,1547,crushing deflection endgame master short
+2028-07-13,7SMGE,r5k1/5pp1/3r3p/1R1N4/1Q1Pp3/q3P2P/5PP1/6K1 w - - 0 37,1808,crushing endgame long
+2028-07-14,cCZcL,8/5R2/1p2Bpk1/1PbPp3/P3P1P1/4q1P1/6Qp/7K b - - 2 44,1474,advancedPawn endgame mate mateIn2 promotion short
+2028-07-15,EH3Ey,1R6/q3pk1p/4p1p1/2b5/8/2Q4P/5PP1/3r1BK1 w - - 4 39,1410,dovetailMate endgame fork mate mateIn2 short
+2028-07-16,5HbdK,r4rk1/pp3ppp/2np1q2/8/6b1/1Bb2N2/P2N1PPP/2RQ1RK1 w - - 0 15,1401,advantage middlegame short
+2028-07-17,c32ld,r5k1/1pR2ppp/3r4/p3p3/4P1q1/PP1P1nP1/1Q2BP1P/3R3K b - - 0 25,1803,crushing fork long middlegame
+2028-07-18,2m2Wl,4qrk1/1pR3b1/p5pp/3Pp2n/N3Q3/1P2B2P/P5P1/6K1 b - - 0 23,1707,advantage attraction fork middlegame sacrifice veryLong
+2028-07-19,of4mJ,3R1r2/pkp3p1/1p6/2p1r3/2Q2qPp/1NP4P/PP4P1/7K w - - 2 32,1620,endgame epauletteMate mate mateIn2 sacrifice short
+2028-07-20,81kU1,5k2/1q6/4Rp1p/1P3QpP/3P4/6PK/5P2/2r5 b - - 5 41,1808,endgame long mate mateIn3 sacrifice
+2028-07-21,V1Gbj,N3k2r/4ppb1/b1p4p/p5p1/8/PBp1K2P/1P3PP1/3R3n w k - 0 22,1418,fork mate mateIn2 middlegame short
+2028-07-22,sZzGE,7k/6p1/3p3p/3q4/1P1r4/8/1PQ1R1PP/6K1 b - - 1 31,1482,crushing endgame fork veryLong
+2028-07-23,6vXsl,7r/2p1kqQp/5n2/1r6/8/8/PPP3P1/5R1K w - - 7 34,1373,crushing deflection endgame pin short
+2028-07-24,I8CKY,r1bqkb1r/pp3ppp/2pp4/n2B4/4PB2/2N2Q2/PPP2PPP/R3K2R w KQkq - 0 10,1542,attackingF2F7 crushing discoveredAttack discoveredCheck long middlegame sacrifice
+2028-07-25,KIY8e,r2r2k1/pp3ppp/8/2n5/1Q1q4/5B1P/PP3PP1/R3R1K1 w - - 4 23,1706,crushing deflection middlegame short
+2028-07-26,WddCX,3r3k/1r1P2p1/p6p/8/B3R3/6P1/1p3K1P/8 w - - 0 36,1729,crushing endgame short
+2028-07-27,htYq6,8/8/R7/3k4/2nb4/4p1PP/5P2/5K2 b - - 1 66,1688,advancedPawn crushing endgame master masterVsMaster short
+2028-07-28,BU7yB,R7/8/8/1k5K/1n4P1/7P/p7/8 b - - 0 55,1450,advancedPawn crushing endgame promotion quietMove short
+2028-07-29,WR6oX,8/pB4p1/Pp1pkp1p/2b2b2/5P2/8/5PK1/2R5 w - - 0 37,1650,advantage deflection endgame short skewer
+2028-07-30,FvafA,5kr1/5p1p/p1Q5/2PP4/3P4/6P1/P6P/qr2R1K1 w - - 0 25,1791,backRankMate endgame long mate mateIn3
+2028-07-31,A1HHb,r1b1k2r/p1p2pP1/3p4/6p1/8/2N5/PPP2PqP/R2QK2R b KQkq - 0 13,1533,crushing hangingPiece long middlegame
+2028-08-01,IX8Gy,5r1k/p4p1N/3p3P/3Pp1P1/4b3/2P5/P4Q1K/1q6 w - - 0 36,1379,endgame mate mateIn2 sacrifice short
+2028-08-02,1DU9r,2k5/p2p2p1/3B4/4N2p/6nP/2PP4/r7/3K2R1 b - - 0 32,1405,crushing endgame short skewer
+2028-08-03,nV8p4,2rQq1k1/4Ppp1/p4n1p/8/5p2/7P/6P1/3R3K w - - 1 31,1749,attraction clearance crushing endgame fork long pin sacrifice
+2028-08-04,Z6Dxm,4r3/2R1n2k/2p3p1/2K2p1p/1PP2P2/6PP/8/8 w - - 0 44,1827,crushing endgame short
+2028-08-05,GlwaT,8/Bp6/2pk4/8/PKP5/1P6/7r/8 w - - 1 57,1397,crushing endgame short skewer
+2028-08-06,DQiyU,6k1/1q1nbpp1/1Pr1p3/3pP2p/3P4/pQ1N3P/R4PP1/1R4K1 b - - 8 39,1507,crushing middlegame short
+2028-08-07,ww2po,r4rk1/ppp3pp/3p3q/3Ppp1n/2P1P2Q/7P/PPB2PPK/R3R3 b - - 3 23,1877,crushing middlegame short trappedPiece
+2028-08-08,BM4yc,8/pb5k/7r/5R1P/1p1N4/1P1p2P1/P4PB1/6K1 b - - 0 39,1799,advancedPawn advantage endgame promotion short
+2028-08-09,duJsP,r3kb1r/ppp1qppp/8/8/6b1/5B2/PPP1QPPP/R1B2RK1 b kq - 0 11,1493,castling crushing defensiveMove long middlegame xRayAttack
+2028-08-10,GUz85,2rr3k/p3q2p/1pb1B1p1/2pp2P1/8/1P1P4/P1Pp3Q/5K1R w - - 2 29,1797,attraction discoveredAttack kingsideAttack mate mateIn4 middlegame pin sacrifice veryLong
+2028-08-11,MHuET,8/1p1n3R/p3kr1p/3pp2B/1P6/2P5/P2r4/5R1K w - - 6 33,1833,crushing endgame short
+2028-08-12,DZDo0,2k1r3/p1p2ppp/2Qb1n2/8/8/2Nq4/PP3PR1/3R2K1 b - - 2 22,1349,mate mateIn2 middlegame pillsburysMate sacrifice short
+2028-08-13,IvyCD,6rk/pp4p1/6Qp/2p2q2/8/2N5/PPP2r2/1K4RR b - - 1 26,1415,advantage deflection middlegame short
+2028-08-14,xinCY,8/4k1pp/ppq2p2/8/1P1pp3/1Q6/P4PPP/4N1K1 b - - 1 33,1749,advancedPawn advantage endgame long pin
+2028-08-15,1n1yr,r7/P2R3p/4p3/8/8/3p1P2/2k3PP/4K3 b - - 6 47,1478,advancedPawn advantage deflection endgame exposedKing long promotion rookEndgame sacrifice
+2028-08-16,r3VAY,r1bqk3/pppp1pQr/2nb1n1p/4p3/2B4N/3P4/PPP2PPP/RNB2RK1 w q - 1 9,1464,attackingF2F7 mate mateIn2 opening short
+2028-08-17,zcvho,8/5pk1/6p1/1p2N1Kp/p7/2P3P1/P4r2/1B2R3 b - - 0 34,1772,endgame fork mate mateIn2 short
+2028-08-18,UEJxr,1k6/pp1q2p1/7p/3p4/PPQ5/7r/3r4/2R3K1 w - - 0 35,1869,backRankMate endgame fork long mate mateIn3
+2028-08-19,XOBz1,6k1/1q4pp/5p2/2Qp4/p3rP2/P3P1B1/1n3RPP/6K1 w - - 2 30,1547,advantage deflection endgame fork long
+2028-08-20,hIBQ6,5k2/R4p1p/3Np1p1/8/3P4/4P1Pq/2r5/R5K1 w - - 0 40,1356,endgame long mate mateIn3
+2028-08-21,x9VmJ,3q2r1/p3Nppk/1p1n4/2r3Q1/8/8/P4PPP/4R1K1 w - - 0 25,1752,anastasiaMate master mate mateIn2 middlegame short
+2028-08-22,KTLOu,r4r2/p3ppkN/2p2n1R/3p4/1p1P4/3P2P1/PP4P1/2K4R b - - 0 23,1551,advantage endgame short
+2028-08-23,sedxZ,7Q/6Q1/4p3/3pP3/3P4/1n2B3/1k3P1K/q4q2 b - - 0 51,1356,endgame exposedKing long mate mateIn3
+2028-08-24,dEGk8,r5k1/5p2/2pP3p/p1n2bp1/8/5P2/P5PP/R3R1K1 w - - 0 25,1675,advantage endgame fork master short
+2028-08-25,knsuT,8/5kpp/2B1b3/pP2Rp2/r2p4/3P2P1/5PKP/8 w - - 0 28,1868,advancedPawn crushing endgame short
+2028-08-26,V7Jyh,6k1/p1bp3p/1p2p1p1/7r/P1PP1P1r/1P2BRKP/1N6/5R2 b - - 6 34,1300,advantage long middlegame skewer
+2028-08-27,j2FlF,1r4k1/pq3p1p/2R5/3p4/P2P1Q2/4pP1P/6P1/1rR3K1 b - - 0 32,1800,advancedPawn crushing endgame pin veryLong
+2028-08-28,q46bW,8/7p/1Pk5/2P3p1/4p1P1/5p2/2R1rP1P/3K4 b - - 6 43,1348,advancedPawn crushing endgame long rookEndgame
+2028-08-29,vBI6m,r4rk1/1p3pp1/pb5p/4N3/1P1Pp1Qq/PB6/8/2R1R1K1 b - - 1 31,1383,advantage exposedKing fork long middlegame
+2028-08-30,msi9v,r1b1kb1Q/ppp5/2p3p1/8/5pq1/2PP2P1/P1P2P1P/R1B2K1R b q - 0 14,1647,mate mateIn2 middlegame short
+2028-08-31,WBs99,q1b2rk1/1pQ3p1/p3pb1p/4pP2/B6P/6P1/PP3PK1/2RR4 b - - 0 24,1444,advantage discoveredAttack discoveredCheck master middlegame short
+2028-09-01,vMvvD,r3r1k1/p1p2pp1/1p1p2n1/n1qP3Q/2P5/P6R/6PP/5R1K w - - 6 30,1491,advantage kingsideAttack middlegame pin short
+2028-09-02,ChK6E,2kr3r/1ppq1b2/1b5p/p3B1p1/2P5/PQ3P1P/1P2B1P1/1K1R3R b - - 0 24,1707,crushing fork middlegame short
+2028-09-03,v1GbZ,3r4/p1pk2pp/8/b1P1R3/4PP2/6P1/P5KP/8 w - - 3 33,1547,advantage discoveredAttack endgame short
+2028-09-04,2pIV3,8/7k/4p2P/1p1p3K/3P1pp1/P1P3P1/8/8 w - - 0 75,1524,crushing endgame pawnEndgame veryLong
+2028-09-05,vBNJq,6k1/3bR1r1/2p2r1p/1p1p2pB/p7/P2P2P1/1PP3P1/4R1K1 w - - 4 33,1586,attraction crushing endgame exposedKing fork long
+2028-09-06,vaZZH,rnb1k2r/ppp1qppp/3b4/4N3/2BP1P2/2Q5/PPP3PP/R1B1K2R b KQkq - 2 10,1609,advantage opening pin short
+2028-09-07,W5qcw,4rk2/p4p2/5Q1p/8/8/2R3KP/Pq5P/8 b - - 0 33,1478,advantage endgame short
+2028-09-08,GSKa5,r4rk1/1b5p/ppq3p1/3p1p2/3B1Q2/5B2/PP3PPP/R5K1 w - - 0 21,1814,advantage long middlegame
+2028-09-09,MrUZ8,8/4p2k/6np/p3Q3/4B1P1/1p4KP/4q3/3r4 w - - 0 42,1712,crushing discoveredAttack endgame short
+2028-09-10,pOXPS,2kr3r/ppq1b1Qp/2p1p1p1/4P3/8/P7/1PP3PP/R1B2RK1 b - - 0 19,1351,crushing discoveredAttack middlegame short
+2028-09-11,lAhWX,r4r1k/pp4p1/3R3p/6bQ/2P3b1/2B2q2/PP3P1P/5RK1 w - - 0 28,1538,kingsideAttack long mate mateIn3 middlegame pin
+2028-09-12,kUjTW,5r2/2R2ppk/6p1/4P3/4qP2/6P1/6QP/6K1 b - - 1 54,1735,crushing endgame fork long
+2028-09-13,TYp1h,8/8/1P5k/P2p4/3Pb3/4P3/r5p1/4K1R1 w - - 3 49,1349,advancedPawn crushing endgame promotion veryLong
+2028-09-14,GnUFG,r3kb1r/pppq1p2/5R1p/4p3/4P3/3P4/PPP1Q1PP/RN4K1 b kq - 0 12,1661,crushing middlegame short
+2028-09-15,36ouB,r3k2r/p1pnqppp/1p1p1n2/4p3/2P1b3/1PP3PP/P3NPB1/R1BQ1RK1 w kq - 0 11,1630,advantage fork long middlegame
+2028-09-16,WJRuG,3r2k1/5p1p/p2q1Q2/1p5p/8/2P5/6PP/4R1K1 w - - 1 33,1433,advantage deflection endgame short
+2028-09-17,ojJBC,2R5/1p4pk/3qp2p/1p1rNp2/nP6/P3Q1P1/5P1P/6K1 w - - 2 32,1525,advantage attraction endgame fork sacrifice veryLong
+2028-09-18,U3vOd,2rN2k1/6pp/1p1q1p2/p4P2/2P1Q3/1P6/P5PP/6K1 w - - 2 35,1559,crushing endgame short
+2028-09-19,SClF8,r2qkbnr/ppp3pp/2n5/3pp3/6b1/1B3NP1/PPPP1P2/RNBQR1K1 w kq - 2 10,1849,crushing discoveredAttack discoveredCheck exposedKing long opening sacrifice
+2028-09-20,kHJGy,2Q5/r3qrkp/4p1nR/p2p1p2/P4b2/1pPB4/1P3P2/1K4R1 w - - 4 31,1891,mate mateIn2 middlegame sacrifice short triangleMate
+2028-09-21,zwHVl,rn2k2r/4bpp1/2pp1B1p/pp2p3/4P3/P2P1N1q/BPP2P2/RN1QR1K1 b kq - 0 13,1819,crushing long opening
+2028-09-22,EWjB3,r1b1k2r/p3nppp/2p5/qBb5/1P6/P1N5/2P2PPP/R1BQK2R b KQkq - 0 11,1367,advantage opening pin short
+2028-09-23,OQohc,r6n/1b2b2k/p1pqP2p/1pp1N3/2P5/1P1P2Q1/PN5P/5RK1 w - - 3 29,1471,cornerMate fork intermezzo long mate mateIn3 middlegame sacrifice
+2028-09-24,vdEQQ,1r3rk1/1p1q2p1/p2N3p/P1b1p3/5p2/1R1P1Q2/5PPP/5RK1 w - - 0 30,1631,advantage fork middlegame short
+2028-09-25,byCjF,8/pp3k1p/4b1p1/3p1p2/1PrP1B1P/P3RP2/3K2P1/8 b - - 1 26,1372,crushing endgame fork long
+2028-09-26,afrCL,5rk1/p1R3rp/bp6/1q1p3Q/3P4/P3P3/1P3P1P/4K2R w K - 0 25,1757,attraction killBoxMate mate mateIn4 middlegame veryLong
+2028-09-27,tF3Pw,4r1k1/2Q4p/1R3pp1/8/5B2/5PP1/6KP/3q4 b - - 3 46,1848,endgame mate mateIn4 veryLong
+2028-09-28,m8CHg,2R2R2/6pk/6rp/1q6/p2p1Q2/P6P/5PPK/1r6 b - - 5 38,1839,attraction endgame long mate mateIn3 sacrifice
+2028-09-29,yXR42,r2q1rk1/2p3pn/pb1p3p/1p3b2/8/5N1P/PPB2PP1/R1BQR1K1 w - - 0 18,1635,crushing intermezzo kingsideAttack opening short
+2028-09-30,XFaIz,4k2r/2p1nppp/8/8/2Pp3b/6N1/1P1B1P1P/3KR3 w k - 3 24,1616,advantage endgame pin short
+2028-10-01,BpCIE,r1b3k1/1pp3qr/p1n1p1Q1/4Pp2/8/2PB3R/PP4PP/R5K1 w - - 5 19,1790,crushing exposedKing kingsideAttack long middlegame
+2028-10-02,tJnKq,4rk2/p2P2pp/2q1Qp2/8/6P1/6KP/PP2RP2/8 b - - 0 35,1684,advantage endgame short
+2028-10-03,scFm3,r2q2nr/pp1n1kpb/2pbp2p/8/2BP3P/6N1/PPP1QPP1/R1B1K2R w KQ - 0 12,1479,fork mate mateIn2 opening short
+2028-10-04,3BZl3,3r1k2/1pq3bQ/p2pB3/8/5P2/3p3P/PPP3R1/3R2K1 b - - 0 28,1474,crushing discoveredAttack middlegame short
+2028-10-05,B2HIp,2r4k/6pp/1p1Q4/4P3/5P2/1q6/3K2PP/3R1R2 b - - 5 26,1563,endgame epauletteMate mate mateIn2 short
+2028-10-06,l0O9K,r3kbnr/4pppp/p1p3N1/8/3q1NP1/7P/PPPB1P2/R2QK2R b KQkq - 0 14,1562,crushing fork master middlegame short
+2028-10-07,ITepC,rn3rk1/1p2n1pp/p1p1b3/4pp2/2q3P1/2N4P/PPBB1P2/R2QK2R w KQ - 0 16,1684,advantage middlegame short skewer
+2028-10-08,jV8s6,4kr2/6R1/p2qpp1Q/1p1pn2p/6rP/2P1P3/PP2KP2/R7 w - - 0 26,1603,advantage intermezzo long middlegame
+2028-10-09,Ym1op,8/pp2Q3/2k5/n1q5/4R3/P2p1P1P/1P4PK/8 b - - 2 36,1706,advancedPawn advantage endgame short
+2028-10-10,fTNyA,1rr3k1/p6p/1p3QP1/2p5/8/2P3Pq/P4n1P/5RK1 w - - 3 29,1505,advancedPawn endgame fork mate mateIn2 short
+2028-10-11,objMd,3r2k1/pp5p/5Pq1/5pQ1/2pp4/P7/1PP3P1/2K4R w - - 2 32,1523,advancedPawn crushing discoveredAttack endgame pin short
+2028-10-12,cMEAR,r7/bpp4k/p2qp2p/P5pQ/2PpPr2/3n1N2/6PP/RN3RK1 w - - 0 21,1732,attraction crushing discoveredAttack fork middlegame pin veryLong
+2028-10-13,y22oH,7k/1p5p/p5p1/3q4/P3R3/3r4/5QKP/8 w - - 1 38,1302,endgame long mate mateIn3
+2028-10-14,l69BA,2R5/1p1rQppk/p6p/1P6/5q2/1P1r2RP/5PPK/8 w - - 5 34,1805,attraction endgame long mate mateIn3 sacrifice
+2028-10-15,SfU4v,2r1k2r/pQ5p/4b2p/3p1q2/3P4/2P5/P2KR3/8 w k - 0 29,1489,advantage endgame pin short skewer
+2028-10-16,x3fuS,6k1/1R3Rpp/8/2b1q2n/2P3b1/3P2P1/4P1BP/1N1Q3K b - - 2 25,1405,clearance long mate mateIn3 middlegame sacrifice
+2028-10-17,8DX2N,r4rk1/2p3qp/pp2p1pQ/1b6/3PPNP1/2P5/PP6/R3K2R w KQ - 0 23,1516,advantage attraction kingsideAttack middlegame short
+2028-10-18,EAYd2,8/q5kp/1P1p2p1/3P4/2Pr1Pb1/6P1/4p2P/4R1K1 w - - 0 33,1859,advancedPawn crushing defensiveMove endgame short
+2028-10-19,t22qa,r3k2r/5p1p/p1N1pp2/3p4/8/P1bQ4/1qP2PP1/4RR1K w kq - 2 21,1822,advantage middlegame short
+2028-10-20,pqFGb,7k/p5pp/2b1PP2/1p1q4/1P1B2Pn/2Pr4/P3Q2P/5RK1 w - - 1 35,1441,advancedPawn kingsideAttack mate mateIn2 middlegame short
+2028-10-21,yfs8e,r1bqk2r/ppp1bpp1/4pn1p/4Q3/3P1B1P/P4N2/1PP2PP1/R3KB1R b KQkq - 2 12,1834,advantage opening short
+2028-10-22,Yspnk,4r3/1R6/8/4p1kp/p3P1p1/Pn4P1/1PK1P1BP/8 b - - 2 40,1320,crushing discoveredAttack discoveredCheck endgame fork long
+2028-10-23,H1gvw,3r2k1/2p2pp1/p1b3qp/4P3/3PN3/3Q1P2/P5PP/5RK1 b - - 2 24,1326,advantage endgame short skewer
+2028-10-24,JDv8l,2k5/pp4p1/5n2/2B2p1p/5P2/2P3P1/PP1r1R1P/7K b - - 2 27,1617,advantage endgame fork long master
+2028-10-25,GhE38,r4r2/p5b1/1p1q1kpp/4np2/2Bp3P/1N1P2P1/PP1Q1P2/R1B3K1 w - - 6 23,1806,mate mateIn2 middlegame sacrifice short
+2028-10-26,mBfsU,5r1k/2p3p1/4Q2p/8/P7/3q1N2/5KPP/R7 b - - 0 25,1721,advantage endgame master pin short
+2028-10-27,3dPoC,2k5/1p1b1p1p/2pqp3/4R3/3P4/5Q2/P1P3r1/3KR3 b - - 1 33,1471,endgame mate mateIn2 short
+2028-10-28,2H2bO,r3r1k1/1pqn1ppp/2p3b1/1PPp4/3Pn3/1QN2N2/4BPPP/R3R1K1 b - - 4 18,1760,advantage capturingDefender discoveredAttack long middlegame
+2028-10-29,fbBsO,6rk/p7/3b4/2p5/8/3P1QqP/PPP3P1/5RK1 b - - 4 29,1622,crushing endgame long pin
+2028-10-30,KBmdf,r2qr1k1/pppb2pp/3b1p2/3Pn2Q/7N/6P1/PBP2PBP/R4RK1 b - - 2 15,1465,crushing middlegame short trappedPiece
+2028-10-31,CeWzG,1rq1kb1r/p1Q1pppp/3P4/1b6/8/8/P2N1PPP/R3R1K1 w k - 4 20,1456,mate mateIn2 middlegame short
+2028-11-01,uIX6E,5k2/p1p2pp1/bp2p2p/4P3/1n2P2P/1Np1B1P1/P7/4KB2 b - - 1 28,1850,crushing endgame fork master short
+2028-11-02,QBVJC,r5nr/1p1kb2p/1B2p3/1N1pP1p1/8/P7/1PP3PP/R1R3K1 b - - 0 19,1578,advantage fork middlegame short
+2028-11-03,dg9wu,6k1/5pp1/4p2p/1QB1n3/pP5P/Pq4P1/5P1K/8 w - - 1 35,1526,crushing endgame fork short
+2028-11-04,9iI5O,r1b2rk1/ppb3pp/1np5/3n2P1/3B4/2NB4/PPP3PP/4RR1K w - - 1 22,1825,advantage deflection kingsideAttack middlegame short
+2028-11-05,pSliZ,1k1r4/ppp5/3b4/3Q1BN1/3n4/2q2N1P/5PP1/1R4K1 b - - 0 31,1553,crushing discoveredAttack middlegame short
+2028-11-06,Wkl0i,5r1k/4R2p/3Q2p1/2p2r2/p1qp4/P4P2/2P4P/2K3R1 w - - 2 36,1582,attraction endgame long master mate mateIn3 sacrifice
+2028-11-07,wCUC4,8/8/1k1P4/1P6/1K3p1P/8/7P/8 b - - 0 52,1626,advancedPawn crushing endgame long pawnEndgame
+2028-11-08,Gcois,r1bq1kr1/pppp2p1/2n4p/2b3N1/4P3/2p5/PP3PPP/RNBQK2R w KQ - 0 9,1779,crushing fork long opening
+2028-11-09,0aKv3,2k5/ppp1R1p1/8/8/4PQK1/6Nr/P6P/5q2 b - - 4 30,1494,attraction crushing deflection endgame master short
+2028-11-10,pt9xK,7R/pbp2R1p/1p6/3r2k1/PP6/7P/6PK/1r6 w - - 0 34,1568,endgame mate mateIn5 veryLong
+2028-11-11,sN5Yk,r2q1rk1/1p2bp1p/p2pbp2/5N2/2B1Pp2/2N5/PPP3PP/R2Q2K1 w - - 0 17,1394,kingsideAttack mate mateIn2 middlegame short
+2028-11-12,6IxN1,6k1/2P2pp1/B7/8/P4Pb1/2PP3p/3Br3/RN4K1 b - - 0 27,1457,advancedPawn deflection endgame mate mateIn2 promotion short
+2028-11-13,dhfBI,5n1k/1p5r/3Q4/4p3/2B1PpP1/2N5/6q1/3K1R2 b - - 0 39,1644,crushing middlegame pin short
+2028-11-14,r3PQx,5rk1/1R4p1/2pb3p/p4p2/P2P1q2/2PQ1R1P/5PP1/6K1 b - - 0 24,1710,clearance crushing deflection endgame long
+2028-11-15,wtgwG,r7/8/p5R1/1p4p1/1P2Rrpk/8/P1P3P1/6K1 w - - 4 38,1640,crushing endgame long rookEndgame
+2028-11-16,VFe6g,r5k1/pp2Rp1p/2q3p1/2Q3P1/3r1P2/1P4KP/P7/2R5 b - - 0 26,1838,capturingDefender crushing endgame intermezzo long
+2028-11-17,F0YsL,4r1k1/2P5/1P6/R4p2/r4p1p/1bK2P2/6PP/8 w - - 2 51,1747,advancedPawn crushing endgame short
+2028-11-18,6eqPq,3Q1b1k/p6p/4N1p1/2p1p1K1/8/8/PP2q2P/3R4 b - - 6 34,1482,endgame epauletteMate mate mateIn2 short
+2028-11-19,cirXF,4r1r1/1ppq1pbk/7p/1N1p4/3n1P1Q/P3P3/5K2/6RR w - - 0 34,1394,long mate mateIn3 middlegame
+2028-11-20,O0X6F,R7/1p3Qpk/3p3p/2n1p3/2P1P3/4qP1P/6PK/1r6 w - - 3 42,1357,endgame mate mateIn2 short
+2028-11-21,D1L0n,6k1/3Q3p/4N1n1/3pq3/4p1B1/8/4K3/8 w - - 12 56,1322,endgame mate mateIn2 short
+2028-11-22,rvrho,8/p6k/3P2p1/8/8/2Q3P1/2r3rP/4K3 w - - 5 51,1703,advancedPawn crushing endgame long master promotion queenRookEndgame sacrifice
+2028-11-23,nYAeI,5rkr/2p2p2/3p1Qp1/1p2p3/4P2P/P1qP1RP1/8/5R1K w - - 0 29,1560,deflection discoveredAttack endgame mate mateIn4 sacrifice veryLong
+2028-11-24,Bj7im,6k1/1p2qpPp/p5P1/3p3P/3rrB2/1P6/P1P3R1/1Kb2R2 w - - 0 30,1818,advancedPawn attraction kingsideAttack mate mateIn2 middlegame promotion short
+2028-11-25,uAMlZ,6k1/pp3r2/2n1Rp2/2p5/8/2Pr1N2/PP2RPK1/8 b - - 5 38,1548,advantage deflection endgame short
+2028-11-26,We4Zp,7k/8/8/1p4P1/1P1pB2P/2p5/8/5nK1 b - - 1 43,1836,advancedPawn crushing endgame quietMove veryLong
+2028-11-27,BpOhm,5r1k/1bN3p1/p1n1p2p/2qp1n2/5PB1/2PQ4/5P1P/R5K1 w - - 0 25,1679,advantage fork long middlegame
+2028-11-28,9q0PV,4rr1k/pp5p/3p2Q1/2p1b3/2B2q2/1P5R/P4PPP/5RK1 b - - 0 25,1841,advantage kingsideAttack long middlegame sacrifice
+2028-11-29,vbwMj,r1b1k1nr/pp1p1ppp/2n1p3/1N6/2P1q3/4P1P1/PP5P/RN1QKB1R w KQkq - 0 10,1372,crushing fork opening short
+2028-11-30,IDckJ,8/1Qp2r1p/p3R1p1/kp2R3/3P4/Pq5P/1P1b4/K7 b - - 1 45,1558,crushing endgame long
+2028-12-01,3Oqkv,4Rrk1/7p/p1p3p1/8/2PpQ3/1P1Pb3/P4q1p/R6K b - - 7 30,1531,advancedPawn endgame mate mateIn2 promotion short
+2028-12-02,SkfxB,3r2k1/p1Q1pp2/6pp/2p5/8/1K3PP1/1PP4P/4qB1R b - - 1 24,1389,endgame exposedKing long mate mateIn3
+2028-12-03,YibmO,r5k1/1b1n1pp1/p6p/P1q5/8/3PQPP1/7P/RR4K1 w - - 3 29,1834,advantage long middlegame
+2028-12-04,H2Jy7,Nn4k1/6pp/4p3/2b1q3/8/3p1QP1/PP4KP/2R5 b - - 1 23,1746,crushing endgame fork short
+2028-12-05,wStYd,6k1/rNR2rpp/4p3/p2p4/n1bP2B1/8/5PPP/6K1 w - - 0 28,1822,backRankMate deflection long mate mateIn3 middlegame
+2028-12-06,haGvQ,8/8/1R5P/6k1/5p2/1P2pK2/2b3P1/8 b - - 5 45,1470,advancedPawn crushing endgame master short
+2028-12-07,i1F03,2kr3r/pb1n1p2/1pp1pp2/2P5/1P1P4/P4Nq1/5QB1/R1B1R1K1 b - - 1 18,1726,crushing deflection kingsideAttack master middlegame pin short
+2028-12-08,eB7sw,5rk1/1b3ppp/p3p3/1p1p4/1Pn2N2/P1rB4/R1P2PPP/5RK1 w - - 5 23,1836,advantage long middlegame
+2028-12-09,8CUlb,6r1/R2p1k2/2p1pp1p/2P5/3P4/2P2Q1P/1q3PP1/6K1 b - - 4 32,1829,crushing endgame fork long
+2028-12-10,pTV8S,r1b2k2/p1p2p2/1p1q1b2/3P2rQ/6p1/1P4N1/P4PPP/3RR1K1 w - - 5 25,1345,crushing deflection middlegame short
+2028-12-11,eSSgi,rqb2rk1/1p2bppp/p3p3/1Npp1P2/8/1P1B3Q/P1PP2PP/1R2R1K1 w - - 0 19,1626,advancedPawn advantage middlegame short
+2028-12-12,cmmk5,8/5p1k/6p1/8/3qBQ1p/1bp2P2/6PP/5K2 w - - 0 44,1731,crushing discoveredAttack endgame short
+2028-12-13,Fbrxp,6k1/p1r3bp/1p6/2p2B2/P6p/2PP1Q2/1P3PK1/2q5 w - - 0 34,1900,endgame mate mateIn4 veryLong
+2028-12-14,7oPRW,r4rk1/5pp1/Rq3b1p/2pP1b2/2B5/1P3N1P/2P1Q1P1/5RK1 b - - 0 23,1646,advantage discoveredAttack discoveredCheck interference intermezzo long middlegame
+2028-12-15,9t54k,1k2r2r/1pp2ppp/3p4/1p6/2P3n1/1Q2BqP1/PP3P1P/2KR2R1 w - - 0 21,1537,crushing discoveredAttack middlegame short
+2028-12-16,wjLq6,r3k1nr/1pp1nppp/1b1p4/pP2p1B1/P1P1P1q1/1Q1P1N1P/5PP1/RN2K2R b KQkq - 0 13,1504,crushing fork middlegame short
+2028-12-17,plMF6,2r1kn1r/4b3/p3qp2/1p1Rp2p/4BP2/7Q/PPP3PP/2K4R w k - 7 21,1309,crushing deflection master middlegame short
+2028-12-18,Ct21N,1k4r1/1Pp2p2/2R1p1pp/1Q1p4/3P1P2/3KP1P1/PP4q1/8 b - - 7 29,1511,crushing endgame short skewer
+2028-12-19,dGAke,4r2r/4b1k1/p2p1n1p/3P4/2pp3B/P7/1PP1R1PP/5R1K w - - 3 23,1605,attraction crushing fork long middlegame
+2028-12-20,91pvV,4nrk1/2R2pbp/3P2p1/8/2B1nB2/2q2N2/P1b1QPPP/6K1 w - - 3 23,1657,crushing discoveredAttack middlegame short
+2028-12-21,8BP6s,5qk1/r6p/p1pP2pn/1pP2b2/PP6/2QBr2P/6P1/1R3RK1 w - - 2 29,1552,advantage discoveredAttack middlegame short
+2028-12-22,V4DqV,2kr4/Rp3Bpp/2p2n2/8/5B2/P6P/1Pb3PK/r7 w - - 0 24,1386,mate mateIn2 middlegame pillsburysMate pin short
+2028-12-23,rUpjZ,1r4n1/6kp/pp1p2P1/2pPp1qn/1PP5/P1NB4/6PP/5RK1 w - - 0 25,1452,mate mateIn2 middlegame short
+2028-12-24,Digcj,3r4/1p1r1p2/p3pPpk/2R5/3PB1PP/P7/1P3PK1/2n5 w - - 0 34,1807,endgame master mate mateIn2 sacrifice short
+2028-12-25,ZWahB,r1r2n1k/1pp2P2/p2pN1Pp/8/8/8/PPP5/1K3R2 w - - 0 34,1332,advancedPawn endgame fork mate mateIn2 promotion short
+2028-12-26,xaZDa,rn2k2r/p3bppp/2p1p3/q7/1pPP1B2/4PN2/P1Q1BPPP/R3K2R b KQkq - 0 14,1400,advantage clearance discoveredAttack discoveredCheck middlegame pin short
+2028-12-27,hXfBn,3k4/2p1qp2/p1B3pp/3p4/3Q4/P4P2/1P3KPP/2r5 w - - 0 38,1803,endgame mate mateIn2 short
+2028-12-28,wrLpL,r5k1/1p4p1/pqp2rQp/3pRp2/3P4/P6P/2P2PP1/4R1K1 w - - 2 23,1569,crushing deflection endgame kingsideAttack veryLong
+2028-12-29,zFLTz,1R5Q/p1p1kpp1/8/6q1/4P3/6p1/PP3b2/K4b2 w - - 0 33,1435,crushing endgame short skewer
+2028-12-30,4nPM1,3R4/4KP2/8/8/8/8/1p2k3/5r2 w - - 6 64,1576,advancedPawn crushing endgame long promotion rookEndgame
+2028-12-31,AEMBB,1r1r2k1/p5pp/5p2/1pPbp3/6B1/P1K4P/1P6/3R2R1 w - - 4 25,1392,attraction crushing endgame fork long sacrifice
+2029-01-01,FZmn5,r1b1k2r/1ppp1ppp/8/pN1PP3/2Pp3q/P5P1/1P1B4/R2QKB1R b KQkq - 0 14,1711,mate mateIn2 middlegame short
+2029-01-02,6uzk9,7k/pp2p2p/r2p1n1P/q3rb2/8/1PN2P2/PP2N1Q1/K2R3R b - - 2 25,1773,attraction long mate mateIn3 middlegame pillsburysMate sacrifice
+2029-01-03,tMQA3,8/5pk1/3R4/6p1/6K1/5P2/3R3P/4q3 b - - 11 46,1365,endgame mate mateIn2 queenRookEndgame short
+2029-01-04,AsWIt,2r1r1k1/4ppbp/p4np1/qN2B3/8/1P5P/P2QBPP1/2RR2K1 b - - 0 19,1316,capturingDefender crushing middlegame short
+2029-01-05,dhhNk,1R5Q/8/kp6/2p5/3N4/K7/1r1n4/8 b - - 0 43,1773,endgame mate mateIn2 short vukovicMate
+2029-01-06,F0Nok,8/5pk1/pq1r1np1/2R3B1/1ppr4/7P/PP3Q2/5RK1 w - - 1 38,1620,crushing fork master middlegame short
+2029-01-07,aQDrj,3r2k1/pp3pp1/2p1b2p/3nP3/3P1q2/1P1B1N1P/P4QP1/4R1K1 w - - 1 23,1792,crushing middlegame short trappedPiece
+2029-01-08,gTRJ5,8/5p2/p3k1p1/1p4P1/8/2P1KB2/PP2R2r/3r2R1 b - - 0 35,1469,crushing endgame short
