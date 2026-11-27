@@ -1,6 +1,6 @@
 # ChessFolio
 
-A premium chess app for iPhone, designed for iPhone Duo. Lacquer-and-gold 3D sets in three themes,
+A chess app for iPhone, designed for iPhone Duo. Hand-finished 3D chess sets,
 eight Stockfish opponents, two-player hand-off, puzzles, full game review with an on-device coach,
 and, on iPhone Duo, a board that opens like a book.
 

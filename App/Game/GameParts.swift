@@ -16,7 +16,7 @@ struct PieceIcon: View {
             .frame(width: s, height: s)
             .offset(y: height / 2 - 0.36 * s)
             .frame(width: height * 0.62, height: height)
-            // A hairline rim keeps ebony pieces visible on dark panels, and ivory ones on light panels.
+            // A hairline rim keeps dark pieces visible on dark panels, and light ones on light panels.
             .shadow(color: rim, radius: 0.6)
             .accessibilityHidden(true)
     }

@@ -171,7 +171,7 @@ struct ResultOverlay: View {
     }
 }
 
-/// Gold, ivory and ebony confetti that bursts from the top and drifts down over about four seconds.
+/// Gold, light and dark confetti that bursts from the top and drifts down over about four seconds.
 struct Confetti: View {
     let theme: DuoTheme
     let started: Date
