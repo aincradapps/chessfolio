@@ -4,6 +4,8 @@ A chess app for iPhone, designed for iPhone Duo. Hand-finished 3D chess sets,
 eight Stockfish opponents, two-player hand-off, puzzles, full game review with an on-device coach,
 and, on iPhone Duo, a board that opens like a book.
 
+[Download ChessFolio on the App Store](https://apps.apple.com/app/id6839809940)
+
 ## Licences
 
 - **Code:** GNU General Public License v3 (see `LICENSE`). This covers everything in `App/`,
